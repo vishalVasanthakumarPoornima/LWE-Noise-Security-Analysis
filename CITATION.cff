@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this research software or data, please cite this repository."
 title: "LWE Noise Security Analysis"
 type: software
+repository-code: https://github.com/vishalVasanthakumarPoornima/LWE-Noise-Security-Analysis
 authors:
   - family-names: "Poornima"
     given-names: "Vishal Vasanthakumar"
