@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research software or data, please cite this repository."
+title: "LWE Noise Security Analysis"
+type: software
+authors:
+  - family-names: "Poornima"
+    given-names: "Vishal Vasanthakumar"
+  - family-names: "Tran"
+    given-names: "Thomas Tu"
+keywords:
+  - "learning with errors"
+  - "post-quantum cryptography"
+  - "Monte Carlo simulation"
+  - "maximum likelihood"
