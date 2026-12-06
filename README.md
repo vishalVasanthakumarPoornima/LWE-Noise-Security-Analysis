@@ -44,4 +44,8 @@ Or open the final notebook in Colab and choose **Run all**. For exact comparison
 
 The results are specific to modulus 11, six-coordinate ternary secrets, and the tested scoring rules. Maximum likelihood assumes the exact error distribution is known. At fixed dimension, exhaustive search scores the same number of candidates under every noise law. With a uniformly random subset of size k, recovery also requires that the true secret be included, which happens with probability k/729. The measurements describe recovery in this synthetic setting and do not estimate practical attack costs or security levels for ML-KEM or FrodoKEM.
 
-This is a graduate academic research project. OpenAI Codex assisted with the notebook audit, validation, research synthesis and artifact preparation. A reuse license is pending author agreement.
+This is a graduate academic research project. OpenAI Codex assisted with notebook development, experimental validation, analysis, and documentation.
+
+## License
+
+Vishal Vasanthakumar Poornima and Thomas Tu Tran license the project's original code, notebook, documentation, figures, and synthetic results under the [MIT License](LICENSE) to the extent they hold the rights to do so. Third-party works, including cited papers and linked resources, retain their own terms.
