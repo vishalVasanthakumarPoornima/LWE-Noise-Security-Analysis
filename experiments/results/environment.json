@@ -1,0 +1,36 @@
+{
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.6",
+  "os": "Darwin",
+  "architecture": "arm64",
+  "seed": 20261201,
+  "scaling_seed": 20261208,
+  "timing_seed": 20262202,
+  "bootstrap_seed": 271828,
+  "bootstrap_draws": 3000,
+  "n": 6,
+  "q": 11,
+  "samples": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "trials": 400,
+  "budgets": [
+    10,
+    30,
+    100,
+    300,
+    729
+  ],
+  "scaling_dimensions": [
+    4,
+    6,
+    8
+  ],
+  "scaling_trials": 24,
+  "noise_timing_trials": 40
+}

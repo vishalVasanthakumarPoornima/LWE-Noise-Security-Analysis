@@ -1,0 +1,2241 @@
+noise,m,method,trial,milliseconds,success
+none,4,ML,0,0.194917,1
+none,4,squared,0,0.080791,1
+none,6,squared,0,0.075709,1
+none,6,ML,0,0.055666,1
+none,8,squared,0,0.078333,1
+none,8,ML,0,0.06125,1
+none,10,ML,0,0.071667,1
+none,10,squared,0,0.090666,1
+CBD eta=1,4,squared,0,0.053667,1
+CBD eta=1,4,ML,0,0.043,1
+CBD eta=1,6,ML,0,0.05225,1
+CBD eta=1,6,squared,0,0.061667,1
+CBD eta=1,8,squared,0,0.07275,1
+CBD eta=1,8,ML,0,0.060042,1
+CBD eta=1,10,ML,0,0.066875,1
+CBD eta=1,10,squared,0,0.085375,1
+CBD eta=2,4,ML,0,0.044125,0
+CBD eta=2,4,squared,0,0.050709,0
+CBD eta=2,6,ML,0,0.05125,1
+CBD eta=2,6,squared,0,0.061083,1
+CBD eta=2,8,ML,0,0.0585,1
+CBD eta=2,8,squared,0,0.072083,1
+CBD eta=2,10,squared,0,0.084541,1
+CBD eta=2,10,ML,0,0.06575,1
+CBD eta=4,4,squared,0,0.051583,0
+CBD eta=4,4,ML,0,0.046166,0
+CBD eta=4,6,squared,0,0.061791,0
+CBD eta=4,6,ML,0,0.051958,0
+CBD eta=4,8,ML,0,0.059667,0
+CBD eta=4,8,squared,0,0.072917,0
+CBD eta=4,10,ML,0,0.066292,1
+CBD eta=4,10,squared,0,0.07975,1
+Gaussian-like sigma=1,4,squared,0,0.049166,0
+Gaussian-like sigma=1,4,ML,0,0.043167,0
+Gaussian-like sigma=1,6,squared,0,0.05925,1
+Gaussian-like sigma=1,6,ML,0,0.050916,1
+Gaussian-like sigma=1,8,squared,0,0.069,1
+Gaussian-like sigma=1,8,ML,0,0.057125,1
+Gaussian-like sigma=1,10,ML,0,0.065417,1
+Gaussian-like sigma=1,10,squared,0,0.079958,1
+"uniform [-2,2]",4,ML,0,0.045833,0
+"uniform [-2,2]",4,squared,0,0.048542,0
+"uniform [-2,2]",6,squared,0,0.059875,1
+"uniform [-2,2]",6,ML,0,0.047584,0
+"uniform [-2,2]",8,ML,0,0.057167,1
+"uniform [-2,2]",8,squared,0,0.068792,1
+"uniform [-2,2]",10,squared,0,0.080791,1
+"uniform [-2,2]",10,ML,0,0.072,1
+"spike (0, ±2)",4,ML,0,0.0425,1
+"spike (0, ±2)",4,squared,0,0.050416,1
+"spike (0, ±2)",6,ML,0,0.0505,1
+"spike (0, ±2)",6,squared,0,0.060625,0
+"spike (0, ±2)",8,squared,0,0.072917,1
+"spike (0, ±2)",8,ML,0,0.056959,1
+"spike (0, ±2)",10,squared,0,0.083375,1
+"spike (0, ±2)",10,ML,0,0.064875,1
+none,4,ML,1,0.042709,1
+none,4,squared,1,0.047834,1
+none,6,squared,1,0.058708,1
+none,6,ML,1,0.047209,1
+none,8,ML,1,0.056541,1
+none,8,squared,1,0.069042,1
+none,10,ML,1,0.064125,1
+none,10,squared,1,0.078833,1
+CBD eta=1,4,ML,1,0.040791,0
+CBD eta=1,4,squared,1,0.048083,0
+CBD eta=1,6,ML,1,0.048083,1
+CBD eta=1,6,squared,1,0.058458,1
+CBD eta=1,8,ML,1,0.055833,1
+CBD eta=1,8,squared,1,0.075208,1
+CBD eta=1,10,squared,1,0.083041,1
+CBD eta=1,10,ML,1,0.06525,1
+CBD eta=2,4,squared,1,0.0505,0
+CBD eta=2,4,ML,1,0.041625,0
+CBD eta=2,6,ML,1,0.050333,0
+CBD eta=2,6,squared,1,0.059834,0
+CBD eta=2,8,ML,1,0.058167,1
+CBD eta=2,8,squared,1,0.070417,1
+CBD eta=2,10,ML,1,0.065959,1
+CBD eta=2,10,squared,1,0.082792,1
+CBD eta=4,4,ML,1,0.070084,0
+CBD eta=4,4,squared,1,0.061167,0
+CBD eta=4,6,ML,1,0.075292,1
+CBD eta=4,6,squared,1,0.070292,1
+CBD eta=4,8,ML,1,0.096584,1
+CBD eta=4,8,squared,1,0.099333,1
+CBD eta=4,10,ML,1,0.080667,1
+CBD eta=4,10,squared,1,0.098375,1
+Gaussian-like sigma=1,4,squared,1,0.054083,0
+Gaussian-like sigma=1,4,ML,1,0.045709,0
+Gaussian-like sigma=1,6,squared,1,0.079458,1
+Gaussian-like sigma=1,6,ML,1,0.061583,1
+Gaussian-like sigma=1,8,squared,1,0.085209,1
+Gaussian-like sigma=1,8,ML,1,0.0675,1
+Gaussian-like sigma=1,10,squared,1,0.102041,1
+Gaussian-like sigma=1,10,ML,1,0.079125,1
+"uniform [-2,2]",4,squared,1,0.052125,0
+"uniform [-2,2]",4,ML,1,0.043042,0
+"uniform [-2,2]",6,squared,1,0.078958,0
+"uniform [-2,2]",6,ML,1,0.061542,0
+"uniform [-2,2]",8,ML,1,0.069833,1
+"uniform [-2,2]",8,squared,1,0.087667,1
+"uniform [-2,2]",10,squared,1,0.100958,1
+"uniform [-2,2]",10,ML,1,0.074042,1
+"spike (0, ±2)",4,ML,1,0.042958,0
+"spike (0, ±2)",4,squared,1,0.050208,0
+"spike (0, ±2)",6,squared,1,0.085417,0
+"spike (0, ±2)",6,ML,1,0.056791,1
+"spike (0, ±2)",8,squared,1,0.08425,1
+"spike (0, ±2)",8,ML,1,0.065542,1
+"spike (0, ±2)",10,squared,1,0.099542,1
+"spike (0, ±2)",10,ML,1,0.076667,1
+none,4,ML,2,0.042542,1
+none,4,squared,2,0.048,1
+none,6,ML,2,0.069125,1
+none,6,squared,2,0.074625,1
+none,8,squared,2,0.08675,1
+none,8,ML,2,0.066292,1
+none,10,squared,2,0.103125,1
+none,10,ML,2,0.073583,1
+CBD eta=1,4,squared,2,0.050458,1
+CBD eta=1,4,ML,2,0.040666,1
+CBD eta=1,6,squared,2,0.080333,1
+CBD eta=1,6,ML,2,0.061917,1
+CBD eta=1,8,squared,2,0.086917,1
+CBD eta=1,8,ML,2,0.067041,1
+CBD eta=1,10,ML,2,0.077875,1
+CBD eta=1,10,squared,2,0.099417,1
+CBD eta=2,4,ML,2,0.042458,0
+CBD eta=2,4,squared,2,0.049334,0
+CBD eta=2,6,squared,2,0.078333,1
+CBD eta=2,6,ML,2,0.06925,1
+CBD eta=2,8,squared,2,0.0865,1
+CBD eta=2,8,ML,2,0.064417,1
+CBD eta=2,10,squared,2,0.095375,1
+CBD eta=2,10,ML,2,0.073708,1
+CBD eta=4,4,ML,2,0.045917,0
+CBD eta=4,4,squared,2,0.049125,0
+CBD eta=4,6,ML,2,0.063542,0
+CBD eta=4,6,squared,2,0.07775,0
+CBD eta=4,8,squared,2,0.083541,0
+CBD eta=4,8,ML,2,0.067792,0
+CBD eta=4,10,ML,2,0.078041,1
+CBD eta=4,10,squared,2,0.097625,1
+Gaussian-like sigma=1,4,ML,2,0.045084,0
+Gaussian-like sigma=1,4,squared,2,0.049958,0
+Gaussian-like sigma=1,6,squared,2,0.072917,0
+Gaussian-like sigma=1,6,ML,2,0.06225,0
+Gaussian-like sigma=1,8,squared,2,0.09225,1
+Gaussian-like sigma=1,8,ML,2,0.06675,1
+Gaussian-like sigma=1,10,squared,2,0.099375,1
+Gaussian-like sigma=1,10,ML,2,0.074,1
+"uniform [-2,2]",4,ML,2,0.042958,0
+"uniform [-2,2]",4,squared,2,0.049166,0
+"uniform [-2,2]",6,squared,2,0.077,0
+"uniform [-2,2]",6,ML,2,0.056375,1
+"uniform [-2,2]",8,ML,2,0.060459,1
+"uniform [-2,2]",8,squared,2,0.083417,0
+"uniform [-2,2]",10,ML,2,0.07475,1
+"uniform [-2,2]",10,squared,2,0.0975,1
+"spike (0, ±2)",4,squared,2,0.050833,0
+"spike (0, ±2)",4,ML,2,0.041,1
+"spike (0, ±2)",6,ML,2,0.05725,1
+"spike (0, ±2)",6,squared,2,0.074916,0
+"spike (0, ±2)",8,ML,2,0.067834,1
+"spike (0, ±2)",8,squared,2,0.083083,0
+"spike (0, ±2)",10,squared,2,0.092084,0
+"spike (0, ±2)",10,ML,2,0.0695,1
+none,4,squared,3,0.05075,1
+none,4,ML,3,0.040916,1
+none,6,squared,3,0.077834,1
+none,6,ML,3,0.056916,1
+none,8,squared,3,0.082625,1
+none,8,ML,3,0.064375,1
+none,10,squared,3,0.100166,1
+none,10,ML,3,0.076625,1
+CBD eta=1,4,ML,3,0.043083,1
+CBD eta=1,4,squared,3,0.049167,1
+CBD eta=1,6,ML,3,0.051541,1
+CBD eta=1,6,squared,3,0.071416,1
+CBD eta=1,8,ML,3,0.064875,1
+CBD eta=1,8,squared,3,0.084417,1
+CBD eta=1,10,ML,3,0.073917,1
+CBD eta=1,10,squared,3,0.093333,1
+CBD eta=2,4,ML,3,0.042166,0
+CBD eta=2,4,squared,3,0.04875,0
+CBD eta=2,6,squared,3,0.075792,1
+CBD eta=2,6,ML,3,0.058208,1
+CBD eta=2,8,ML,3,0.060166,1
+CBD eta=2,8,squared,3,0.082667,1
+CBD eta=2,10,ML,3,0.085167,1
+CBD eta=2,10,squared,3,0.102042,1
+CBD eta=4,4,squared,3,0.050208,0
+CBD eta=4,4,ML,3,0.043875,0
+CBD eta=4,6,squared,3,0.072667,1
+CBD eta=4,6,ML,3,0.059667,1
+CBD eta=4,8,ML,3,0.068625,1
+CBD eta=4,8,squared,3,0.087541,1
+CBD eta=4,10,squared,3,0.095708,1
+CBD eta=4,10,ML,3,0.077667,1
+Gaussian-like sigma=1,4,ML,3,0.047792,0
+Gaussian-like sigma=1,4,squared,3,0.04925,0
+Gaussian-like sigma=1,6,ML,3,0.061208,1
+Gaussian-like sigma=1,6,squared,3,0.077292,1
+Gaussian-like sigma=1,8,ML,3,0.067,0
+Gaussian-like sigma=1,8,squared,3,0.0825,0
+Gaussian-like sigma=1,10,squared,3,0.096167,1
+Gaussian-like sigma=1,10,ML,3,0.073375,1
+"uniform [-2,2]",4,squared,3,0.050666,0
+"uniform [-2,2]",4,ML,3,0.042208,0
+"uniform [-2,2]",6,squared,3,0.072166,0
+"uniform [-2,2]",6,ML,3,0.056542,1
+"uniform [-2,2]",8,ML,3,0.068333,1
+"uniform [-2,2]",8,squared,3,0.084541,0
+"uniform [-2,2]",10,squared,3,0.098667,0
+"uniform [-2,2]",10,ML,3,0.072917,1
+"spike (0, ±2)",4,ML,3,0.041625,0
+"spike (0, ±2)",4,squared,3,0.049125,0
+"spike (0, ±2)",6,squared,3,0.077708,1
+"spike (0, ±2)",6,ML,3,0.057583,1
+"spike (0, ±2)",8,squared,3,0.082708,0
+"spike (0, ±2)",8,ML,3,0.064292,1
+"spike (0, ±2)",10,ML,3,0.077541,1
+"spike (0, ±2)",10,squared,3,0.099291,1
+none,4,ML,4,0.042375,1
+none,4,squared,4,0.049792,1
+none,6,squared,4,0.072833,1
+none,6,ML,4,0.058084,1
+none,8,squared,4,0.087125,1
+none,8,ML,4,0.064708,1
+none,10,squared,4,0.094333,1
+none,10,ML,4,0.07225,1
+CBD eta=1,4,ML,4,0.042208,1
+CBD eta=1,4,squared,4,0.048792,1
+CBD eta=1,6,ML,4,0.059,1
+CBD eta=1,6,squared,4,0.0735,1
+CBD eta=1,8,ML,4,0.065583,1
+CBD eta=1,8,squared,4,0.086958,1
+CBD eta=1,10,squared,4,0.0955,1
+CBD eta=1,10,ML,4,0.074042,1
+CBD eta=2,4,ML,4,0.045083,0
+CBD eta=2,4,squared,4,0.049083,0
+CBD eta=2,6,squared,4,0.071834,0
+CBD eta=2,6,ML,4,0.05675,0
+CBD eta=2,8,ML,4,0.067041,0
+CBD eta=2,8,squared,4,0.085333,0
+CBD eta=2,10,squared,4,0.095917,1
+CBD eta=2,10,ML,4,0.073084,1
+CBD eta=4,4,squared,4,0.04975,0
+CBD eta=4,4,ML,4,0.043708,0
+CBD eta=4,6,squared,4,0.073291,0
+CBD eta=4,6,ML,4,0.059084,0
+CBD eta=4,8,ML,4,0.06125,0
+CBD eta=4,8,squared,4,0.083292,0
+CBD eta=4,10,ML,4,0.076458,0
+CBD eta=4,10,squared,4,0.096417,0
+Gaussian-like sigma=1,4,squared,4,0.050375,0
+Gaussian-like sigma=1,4,ML,4,0.04425,0
+Gaussian-like sigma=1,6,ML,4,0.059709,0
+Gaussian-like sigma=1,6,squared,4,0.072166,0
+Gaussian-like sigma=1,8,squared,4,0.084708,1
+Gaussian-like sigma=1,8,ML,4,0.063167,1
+Gaussian-like sigma=1,10,ML,4,0.074834,1
+Gaussian-like sigma=1,10,squared,4,0.096583,1
+"uniform [-2,2]",4,squared,4,0.049958,0
+"uniform [-2,2]",4,ML,4,0.041041,0
+"uniform [-2,2]",6,squared,4,0.073459,0
+"uniform [-2,2]",6,ML,4,0.05775,0
+"uniform [-2,2]",8,ML,4,0.059042,0
+"uniform [-2,2]",8,squared,4,0.083208,0
+"uniform [-2,2]",10,ML,4,0.074375,1
+"uniform [-2,2]",10,squared,4,0.096417,1
+"spike (0, ±2)",4,ML,4,0.041917,0
+"spike (0, ±2)",4,squared,4,0.049375,0
+"spike (0, ±2)",6,ML,4,0.060667,1
+"spike (0, ±2)",6,squared,4,0.071333,1
+"spike (0, ±2)",8,ML,4,0.065375,1
+"spike (0, ±2)",8,squared,4,0.084958,1
+"spike (0, ±2)",10,squared,4,0.097042,1
+"spike (0, ±2)",10,ML,4,0.073417,1
+none,4,squared,5,0.051166,1
+none,4,ML,5,0.042,1
+none,6,ML,5,0.059709,1
+none,6,squared,5,0.073416,1
+none,8,ML,5,0.079625,1
+none,8,squared,5,0.077416,1
+none,10,ML,5,0.071292,1
+none,10,squared,5,0.085375,1
+CBD eta=1,4,ML,5,0.045833,1
+CBD eta=1,4,squared,5,0.056042,1
+CBD eta=1,6,ML,5,0.051834,1
+CBD eta=1,6,squared,5,0.063084,1
+CBD eta=1,8,ML,5,0.059416,1
+CBD eta=1,8,squared,5,0.072958,1
+CBD eta=1,10,squared,5,0.084042,1
+CBD eta=1,10,ML,5,0.065792,1
+CBD eta=2,4,ML,5,0.043917,1
+CBD eta=2,4,squared,5,0.050375,1
+CBD eta=2,6,ML,5,0.051083,0
+CBD eta=2,6,squared,5,0.061125,0
+CBD eta=2,8,ML,5,0.058667,1
+CBD eta=2,8,squared,5,0.071584,1
+CBD eta=2,10,squared,5,0.083792,1
+CBD eta=2,10,ML,5,0.066583,1
+CBD eta=4,4,squared,5,0.051041,0
+CBD eta=4,4,ML,5,0.044833,0
+CBD eta=4,6,squared,5,0.061417,0
+CBD eta=4,6,ML,5,0.05125,0
+CBD eta=4,8,squared,5,0.071458,0
+CBD eta=4,8,ML,5,0.059084,0
+CBD eta=4,10,ML,5,0.06825,0
+CBD eta=4,10,squared,5,0.081708,0
+Gaussian-like sigma=1,4,squared,5,0.051417,0
+Gaussian-like sigma=1,4,ML,5,0.044875,0
+Gaussian-like sigma=1,6,ML,5,0.052791,1
+Gaussian-like sigma=1,6,squared,5,0.060167,1
+Gaussian-like sigma=1,8,squared,5,0.072083,1
+Gaussian-like sigma=1,8,ML,5,0.059458,1
+Gaussian-like sigma=1,10,squared,5,0.092458,1
+Gaussian-like sigma=1,10,ML,5,0.066959,1
+"uniform [-2,2]",4,squared,5,0.051459,0
+"uniform [-2,2]",4,ML,5,0.04225,0
+"uniform [-2,2]",6,squared,5,0.06075,0
+"uniform [-2,2]",6,ML,5,0.056083,0
+"uniform [-2,2]",8,squared,5,0.075542,0
+"uniform [-2,2]",8,ML,5,0.05675,1
+"uniform [-2,2]",10,ML,5,0.066375,1
+"uniform [-2,2]",10,squared,5,0.082334,0
+"spike (0, ±2)",4,squared,5,0.050208,0
+"spike (0, ±2)",4,ML,5,0.041,1
+"spike (0, ±2)",6,ML,5,0.05025,1
+"spike (0, ±2)",6,squared,5,0.060875,1
+"spike (0, ±2)",8,squared,5,0.071792,1
+"spike (0, ±2)",8,ML,5,0.057708,1
+"spike (0, ±2)",10,squared,5,0.084625,1
+"spike (0, ±2)",10,ML,5,0.0645,1
+none,4,ML,6,0.045541,1
+none,4,squared,6,0.049667,1
+none,6,squared,6,0.061125,1
+none,6,ML,6,0.049708,1
+none,8,squared,6,0.072458,1
+none,8,ML,6,0.077917,1
+none,10,squared,6,0.088666,1
+none,10,ML,6,0.066625,1
+CBD eta=1,4,ML,6,0.044541,0
+CBD eta=1,4,squared,6,0.05075,0
+CBD eta=1,6,ML,6,0.0505,1
+CBD eta=1,6,squared,6,0.060917,1
+CBD eta=1,8,ML,6,0.059375,1
+CBD eta=1,8,squared,6,0.072083,1
+CBD eta=1,10,squared,6,0.084917,1
+CBD eta=1,10,ML,6,0.065209,1
+CBD eta=2,4,ML,6,0.042708,0
+CBD eta=2,4,squared,6,0.099792,0
+CBD eta=2,6,ML,6,0.079167,0
+CBD eta=2,6,squared,6,0.074375,0
+CBD eta=2,8,squared,6,0.078041,1
+CBD eta=2,8,ML,6,0.062292,1
+CBD eta=2,10,squared,6,0.11,1
+CBD eta=2,10,ML,6,0.069666,1
+CBD eta=4,4,ML,6,0.04875,0
+CBD eta=4,4,squared,6,0.054541,0
+CBD eta=4,6,ML,6,0.053792,0
+CBD eta=4,6,squared,6,0.067166,0
+CBD eta=4,8,squared,6,0.073083,0
+CBD eta=4,8,ML,6,0.069,0
+CBD eta=4,10,ML,6,0.06875,1
+CBD eta=4,10,squared,6,0.090042,1
+Gaussian-like sigma=1,4,squared,6,0.056083,0
+Gaussian-like sigma=1,4,ML,6,0.044584,0
+Gaussian-like sigma=1,6,ML,6,0.055334,0
+Gaussian-like sigma=1,6,squared,6,0.060667,0
+Gaussian-like sigma=1,8,squared,6,0.072083,1
+Gaussian-like sigma=1,8,ML,6,0.061667,1
+Gaussian-like sigma=1,10,ML,6,0.067292,1
+Gaussian-like sigma=1,10,squared,6,0.08125,1
+"uniform [-2,2]",4,ML,6,0.049334,0
+"uniform [-2,2]",4,squared,6,0.049291,0
+"uniform [-2,2]",6,ML,6,0.050708,0
+"uniform [-2,2]",6,squared,6,0.059291,0
+"uniform [-2,2]",8,squared,6,0.077875,0
+"uniform [-2,2]",8,ML,6,0.060291,1
+"uniform [-2,2]",10,ML,6,0.065459,1
+"uniform [-2,2]",10,squared,6,0.088125,0
+"spike (0, ±2)",4,squared,6,0.053792,0
+"spike (0, ±2)",4,ML,6,0.04425,1
+"spike (0, ±2)",6,ML,6,0.050375,1
+"spike (0, ±2)",6,squared,6,0.0635,1
+"spike (0, ±2)",8,ML,6,0.060208,1
+"spike (0, ±2)",8,squared,6,0.080084,1
+"spike (0, ±2)",10,ML,6,0.069041,1
+"spike (0, ±2)",10,squared,6,0.081334,1
+none,4,ML,7,0.047959,1
+none,4,squared,7,0.049292,1
+none,6,ML,7,0.049792,1
+none,6,squared,7,0.063042,1
+none,8,ML,7,0.062,1
+none,8,squared,7,0.075875,1
+none,10,ML,7,0.073875,1
+none,10,squared,7,0.085958,1
+CBD eta=1,4,squared,7,0.053792,1
+CBD eta=1,4,ML,7,0.049459,1
+CBD eta=1,6,ML,7,0.049667,1
+CBD eta=1,6,squared,7,0.060209,1
+CBD eta=1,8,squared,7,0.078667,1
+CBD eta=1,8,ML,7,0.060292,1
+CBD eta=1,10,ML,7,0.065791,1
+CBD eta=1,10,squared,7,0.082625,1
+CBD eta=2,4,squared,7,0.055625,1
+CBD eta=2,4,ML,7,0.041166,1
+CBD eta=2,6,squared,7,0.081375,1
+CBD eta=2,6,ML,7,0.049333,1
+CBD eta=2,8,ML,7,0.063708,1
+CBD eta=2,8,squared,7,0.08025,1
+CBD eta=2,10,ML,7,0.065875,1
+CBD eta=2,10,squared,7,0.34075,1
+CBD eta=4,4,squared,7,0.053416,0
+CBD eta=4,4,ML,7,0.050875,0
+CBD eta=4,6,squared,7,0.061708,0
+CBD eta=4,6,ML,7,0.051834,0
+CBD eta=4,8,ML,7,0.062709,0
+CBD eta=4,8,squared,7,0.071875,0
+CBD eta=4,10,squared,7,0.08325,0
+CBD eta=4,10,ML,7,0.0735,0
+Gaussian-like sigma=1,4,squared,7,0.051417,0
+Gaussian-like sigma=1,4,ML,7,0.044709,0
+Gaussian-like sigma=1,6,ML,7,0.052541,0
+Gaussian-like sigma=1,6,squared,7,0.059792,0
+Gaussian-like sigma=1,8,squared,7,0.072125,0
+Gaussian-like sigma=1,8,ML,7,0.058583,0
+Gaussian-like sigma=1,10,squared,7,0.081625,1
+Gaussian-like sigma=1,10,ML,7,0.071625,1
+"uniform [-2,2]",4,ML,7,0.042458,1
+"uniform [-2,2]",4,squared,7,0.048916,0
+"uniform [-2,2]",6,ML,7,0.049709,1
+"uniform [-2,2]",6,squared,7,0.065334,0
+"uniform [-2,2]",8,ML,7,0.058375,1
+"uniform [-2,2]",8,squared,7,0.070167,1
+"uniform [-2,2]",10,squared,7,0.082416,1
+"uniform [-2,2]",10,ML,7,0.0645,1
+"spike (0, ±2)",4,squared,7,0.050208,0
+"spike (0, ±2)",4,ML,7,0.041084,1
+"spike (0, ±2)",6,ML,7,0.049334,1
+"spike (0, ±2)",6,squared,7,0.059833,1
+"spike (0, ±2)",8,squared,7,0.072959,1
+"spike (0, ±2)",8,ML,7,0.057208,1
+"spike (0, ±2)",10,ML,7,0.065666,1
+"spike (0, ±2)",10,squared,7,0.081708,1
+none,4,ML,8,0.045458,1
+none,4,squared,8,0.049916,1
+none,6,ML,8,0.049834,1
+none,6,squared,8,0.064375,1
+none,8,ML,8,0.060334,1
+none,8,squared,8,0.07125,1
+none,10,squared,8,0.082709,1
+none,10,ML,8,0.064333,1
+CBD eta=1,4,squared,8,0.05,1
+CBD eta=1,4,ML,8,0.0435,1
+CBD eta=1,6,squared,8,0.063833,1
+CBD eta=1,6,ML,8,0.048416,1
+CBD eta=1,8,squared,8,0.071167,1
+CBD eta=1,8,ML,8,0.057,1
+CBD eta=1,10,ML,8,0.065667,1
+CBD eta=1,10,squared,8,0.080833,1
+CBD eta=2,4,squared,8,0.053625,0
+CBD eta=2,4,ML,8,0.043833,0
+CBD eta=2,6,ML,8,0.049625,1
+CBD eta=2,6,squared,8,0.059709,1
+CBD eta=2,8,ML,8,0.057375,1
+CBD eta=2,8,squared,8,0.079167,1
+CBD eta=2,10,squared,8,0.08175,1
+CBD eta=2,10,ML,8,0.06875,1
+CBD eta=4,4,squared,8,0.049958,0
+CBD eta=4,4,ML,8,0.043833,0
+CBD eta=4,6,squared,8,0.060167,0
+CBD eta=4,6,ML,8,0.050709,0
+CBD eta=4,8,squared,8,0.075334,0
+CBD eta=4,8,ML,8,0.057917,0
+CBD eta=4,10,squared,8,0.083083,0
+CBD eta=4,10,ML,8,0.06925,0
+Gaussian-like sigma=1,4,ML,8,0.045,1
+Gaussian-like sigma=1,4,squared,8,0.048875,1
+Gaussian-like sigma=1,6,ML,8,0.051792,1
+Gaussian-like sigma=1,6,squared,8,0.063417,1
+Gaussian-like sigma=1,8,ML,8,0.059375,1
+Gaussian-like sigma=1,8,squared,8,0.070958,1
+Gaussian-like sigma=1,10,squared,8,0.085125,1
+Gaussian-like sigma=1,10,ML,8,0.065583,1
+"uniform [-2,2]",4,ML,8,0.042458,0
+"uniform [-2,2]",4,squared,8,0.049417,0
+"uniform [-2,2]",6,squared,8,0.06025,0
+"uniform [-2,2]",6,ML,8,0.048792,1
+"uniform [-2,2]",8,ML,8,0.057167,1
+"uniform [-2,2]",8,squared,8,0.070625,0
+"uniform [-2,2]",10,squared,8,0.082,0
+"uniform [-2,2]",10,ML,8,0.065209,1
+"spike (0, ±2)",4,squared,8,0.050083,0
+"spike (0, ±2)",4,ML,8,0.040916,0
+"spike (0, ±2)",6,ML,8,0.087708,1
+"spike (0, ±2)",6,squared,8,0.170625,1
+"spike (0, ±2)",8,ML,8,0.070459,1
+"spike (0, ±2)",8,squared,8,0.088583,1
+"spike (0, ±2)",10,ML,8,0.07625,1
+"spike (0, ±2)",10,squared,8,0.097334,1
+none,4,squared,9,0.053708,1
+none,4,ML,9,0.04275,1
+none,6,squared,9,0.0745,1
+none,6,ML,9,0.057667,1
+none,8,ML,9,0.060791,1
+none,8,squared,9,0.084292,1
+none,10,squared,9,0.099,1
+none,10,ML,9,0.073541,1
+CBD eta=1,4,ML,9,0.042417,1
+CBD eta=1,4,squared,9,0.049917,1
+CBD eta=1,6,ML,9,0.052167,1
+CBD eta=1,6,squared,9,0.07275,1
+CBD eta=1,8,ML,9,0.066625,1
+CBD eta=1,8,squared,9,0.086625,1
+CBD eta=1,10,ML,9,0.075541,1
+CBD eta=1,10,squared,9,0.096542,1
+CBD eta=2,4,ML,9,0.043166,0
+CBD eta=2,4,squared,9,0.049542,0
+CBD eta=2,6,squared,9,0.074083,1
+CBD eta=2,6,ML,9,0.057458,1
+CBD eta=2,8,squared,9,0.08525,0
+CBD eta=2,8,ML,9,0.064917,0
+CBD eta=2,10,ML,9,0.077375,1
+CBD eta=2,10,squared,9,0.099292,1
+CBD eta=4,4,squared,9,0.051,0
+CBD eta=4,4,ML,9,0.045083,0
+CBD eta=4,6,squared,9,0.0825,0
+CBD eta=4,6,ML,9,0.052125,0
+CBD eta=4,8,ML,9,0.060209,0
+CBD eta=4,8,squared,9,0.071584,0
+CBD eta=4,10,ML,9,0.067542,0
+CBD eta=4,10,squared,9,0.083166,0
+Gaussian-like sigma=1,4,squared,9,0.051208,0
+Gaussian-like sigma=1,4,ML,9,0.043833,0
+Gaussian-like sigma=1,6,squared,9,0.061167,0
+Gaussian-like sigma=1,6,ML,9,0.05125,0
+Gaussian-like sigma=1,8,squared,9,0.072083,1
+Gaussian-like sigma=1,8,ML,9,0.058125,1
+Gaussian-like sigma=1,10,squared,9,0.083708,1
+Gaussian-like sigma=1,10,ML,9,0.066083,1
+"uniform [-2,2]",4,squared,9,0.050708,0
+"uniform [-2,2]",4,ML,9,0.041792,0
+"uniform [-2,2]",6,ML,9,0.050083,0
+"uniform [-2,2]",6,squared,9,0.060083,0
+"uniform [-2,2]",8,ML,9,0.058292,0
+"uniform [-2,2]",8,squared,9,0.071375,1
+"uniform [-2,2]",10,ML,9,0.066625,1
+"uniform [-2,2]",10,squared,9,0.083042,1
+"spike (0, ±2)",4,squared,9,0.078875,0
+"spike (0, ±2)",4,ML,9,0.047167,1
+"spike (0, ±2)",6,ML,9,0.0545,1
+"spike (0, ±2)",6,squared,9,0.062583,1
+"spike (0, ±2)",8,ML,9,0.059,1
+"spike (0, ±2)",8,squared,9,0.07125,1
+"spike (0, ±2)",10,ML,9,0.066125,1
+"spike (0, ±2)",10,squared,9,0.081625,1
+none,4,squared,10,0.052417,1
+none,4,ML,10,0.040833,1
+none,6,ML,10,0.050666,1
+none,6,squared,10,0.06075,1
+none,8,ML,10,0.074666,1
+none,8,squared,10,0.088417,1
+none,10,ML,10,0.075833,1
+none,10,squared,10,0.099,1
+CBD eta=1,4,squared,10,0.052,0
+CBD eta=1,4,ML,10,0.041375,0
+CBD eta=1,6,squared,10,0.075375,1
+CBD eta=1,6,ML,10,0.056666,1
+CBD eta=1,8,squared,10,0.085542,1
+CBD eta=1,8,ML,10,0.06525,1
+CBD eta=1,10,ML,10,0.075916,1
+CBD eta=1,10,squared,10,0.097833,1
+CBD eta=2,4,squared,10,0.05125,0
+CBD eta=2,4,ML,10,0.041375,0
+CBD eta=2,6,squared,10,0.072167,1
+CBD eta=2,6,ML,10,0.056791,1
+CBD eta=2,8,ML,10,0.067166,1
+CBD eta=2,8,squared,10,0.085292,1
+CBD eta=2,10,squared,10,0.097084,1
+CBD eta=2,10,ML,10,0.072709,1
+CBD eta=4,4,squared,10,0.050166,0
+CBD eta=4,4,ML,10,0.044542,0
+CBD eta=4,6,squared,10,0.076458,0
+CBD eta=4,6,ML,10,0.060459,0
+CBD eta=4,8,squared,10,0.084334,0
+CBD eta=4,8,ML,10,0.065875,0
+CBD eta=4,10,ML,10,0.077542,0
+CBD eta=4,10,squared,10,0.09825,0
+Gaussian-like sigma=1,4,squared,10,0.05025,0
+Gaussian-like sigma=1,4,ML,10,0.043958,0
+Gaussian-like sigma=1,6,ML,10,0.059791,0
+Gaussian-like sigma=1,6,squared,10,0.071875,0
+Gaussian-like sigma=1,8,ML,10,0.0705,1
+Gaussian-like sigma=1,8,squared,10,0.086375,1
+Gaussian-like sigma=1,10,squared,10,0.097,1
+Gaussian-like sigma=1,10,ML,10,0.074667,1
+"uniform [-2,2]",4,squared,10,0.050417,0
+"uniform [-2,2]",4,ML,10,0.041625,0
+"uniform [-2,2]",6,ML,10,0.060042,0
+"uniform [-2,2]",6,squared,10,0.073292,0
+"uniform [-2,2]",8,ML,10,0.064292,1
+"uniform [-2,2]",8,squared,10,0.079167,0
+"uniform [-2,2]",10,ML,10,0.080083,1
+"uniform [-2,2]",10,squared,10,0.098916,1
+"spike (0, ±2)",4,ML,10,0.042333,1
+"spike (0, ±2)",4,squared,10,0.049542,1
+"spike (0, ±2)",6,ML,10,0.056917,1
+"spike (0, ±2)",6,squared,10,0.071292,1
+"spike (0, ±2)",8,squared,10,0.083375,1
+"spike (0, ±2)",8,ML,10,0.065,1
+"spike (0, ±2)",10,squared,10,0.094875,1
+"spike (0, ±2)",10,ML,10,0.073292,1
+none,4,ML,11,0.042959,1
+none,4,squared,11,0.049417,1
+none,6,squared,11,0.074625,1
+none,6,ML,11,0.056334,1
+none,8,squared,11,0.084333,1
+none,8,ML,11,0.07525,1
+none,10,squared,11,0.098416,1
+none,10,ML,11,0.073125,1
+CBD eta=1,4,squared,11,0.050125,1
+CBD eta=1,4,ML,11,0.040792,1
+CBD eta=1,6,squared,11,0.072792,1
+CBD eta=1,6,ML,11,0.057375,1
+CBD eta=1,8,ML,11,0.068541,1
+CBD eta=1,8,squared,11,0.085917,1
+CBD eta=1,10,ML,11,0.074875,1
+CBD eta=1,10,squared,11,0.093791,1
+CBD eta=2,4,squared,11,0.050125,0
+CBD eta=2,4,ML,11,0.041417,0
+CBD eta=2,6,ML,11,0.058084,1
+CBD eta=2,6,squared,11,0.073709,1
+CBD eta=2,8,ML,11,0.071167,1
+CBD eta=2,8,squared,11,0.08725,1
+CBD eta=2,10,squared,11,0.099042,1
+CBD eta=2,10,ML,11,0.073625,1
+CBD eta=4,4,ML,11,0.048708,0
+CBD eta=4,4,squared,11,0.049167,0
+CBD eta=4,6,squared,11,0.069875,0
+CBD eta=4,6,ML,11,0.056833,0
+CBD eta=4,8,ML,11,0.067166,0
+CBD eta=4,8,squared,11,0.0815,0
+CBD eta=4,10,ML,11,0.071291,0
+CBD eta=4,10,squared,11,0.104,0
+Gaussian-like sigma=1,4,squared,11,0.053625,1
+Gaussian-like sigma=1,4,ML,11,0.049042,1
+Gaussian-like sigma=1,6,ML,11,0.056125,1
+Gaussian-like sigma=1,6,squared,11,0.074,1
+Gaussian-like sigma=1,8,ML,11,0.074791,1
+Gaussian-like sigma=1,8,squared,11,0.078417,1
+Gaussian-like sigma=1,10,ML,11,0.07925,1
+Gaussian-like sigma=1,10,squared,11,0.096834,1
+"uniform [-2,2]",4,ML,11,0.055167,0
+"uniform [-2,2]",4,squared,11,0.049083,0
+"uniform [-2,2]",6,ML,11,0.054959,0
+"uniform [-2,2]",6,squared,11,0.0685,0
+"uniform [-2,2]",8,squared,11,0.08025,0
+"uniform [-2,2]",8,ML,11,0.061291,0
+"uniform [-2,2]",10,squared,11,0.095792,0
+"uniform [-2,2]",10,ML,11,0.073834,1
+"spike (0, ±2)",4,ML,11,0.039,1
+"spike (0, ±2)",4,squared,11,0.046,1
+"spike (0, ±2)",6,ML,11,0.06575,1
+"spike (0, ±2)",6,squared,11,0.087959,1
+"spike (0, ±2)",8,squared,11,0.077708,1
+"spike (0, ±2)",8,ML,11,0.060667,1
+"spike (0, ±2)",10,ML,11,0.077125,1
+"spike (0, ±2)",10,squared,11,0.09275,1
+none,4,ML,12,0.040083,1
+none,4,squared,12,0.047709,1
+none,6,squared,12,0.071083,1
+none,6,ML,12,0.054917,1
+none,8,squared,12,0.084708,1
+none,8,ML,12,0.064125,1
+none,10,ML,12,0.065916,1
+none,10,squared,12,0.09275,1
+CBD eta=1,4,ML,12,0.03875,0
+CBD eta=1,4,squared,12,0.051042,0
+CBD eta=1,6,ML,12,0.054584,1
+CBD eta=1,6,squared,12,0.076042,1
+CBD eta=1,8,squared,12,0.091834,1
+CBD eta=1,8,ML,12,0.066792,1
+CBD eta=1,10,squared,12,0.103417,1
+CBD eta=1,10,ML,12,0.073125,1
+CBD eta=2,4,ML,12,0.041542,1
+CBD eta=2,4,squared,12,0.048875,1
+CBD eta=2,6,squared,12,0.071375,1
+CBD eta=2,6,ML,12,0.056667,1
+CBD eta=2,8,squared,12,0.084875,1
+CBD eta=2,8,ML,12,0.064708,1
+CBD eta=2,10,ML,12,0.068709,1
+CBD eta=2,10,squared,12,0.095375,1
+CBD eta=4,4,squared,12,0.050083,0
+CBD eta=4,4,ML,12,0.042833,0
+CBD eta=4,6,squared,12,0.074625,1
+CBD eta=4,6,ML,12,0.058458,1
+CBD eta=4,8,squared,12,0.082167,1
+CBD eta=4,8,ML,12,0.066208,1
+CBD eta=4,10,squared,12,0.098042,1
+CBD eta=4,10,ML,12,0.094416,1
+Gaussian-like sigma=1,4,squared,12,0.05525,1
+Gaussian-like sigma=1,4,ML,12,0.060833,1
+Gaussian-like sigma=1,6,ML,12,0.054709,1
+Gaussian-like sigma=1,6,squared,12,0.062083,1
+Gaussian-like sigma=1,8,squared,12,0.072667,1
+Gaussian-like sigma=1,8,ML,12,0.058875,1
+Gaussian-like sigma=1,10,squared,12,0.082583,1
+Gaussian-like sigma=1,10,ML,12,0.066333,1
+"uniform [-2,2]",4,ML,12,0.043084,1
+"uniform [-2,2]",4,squared,12,0.050041,0
+"uniform [-2,2]",6,squared,12,0.0615,0
+"uniform [-2,2]",6,ML,12,0.04975,1
+"uniform [-2,2]",8,squared,12,0.0715,0
+"uniform [-2,2]",8,ML,12,0.056958,1
+"uniform [-2,2]",10,ML,12,0.06625,1
+"uniform [-2,2]",10,squared,12,0.081625,0
+"spike (0, ±2)",4,squared,12,0.050458,1
+"spike (0, ±2)",4,ML,12,0.041208,1
+"spike (0, ±2)",6,ML,12,0.050208,1
+"spike (0, ±2)",6,squared,12,0.059125,1
+"spike (0, ±2)",8,squared,12,0.07475,1
+"spike (0, ±2)",8,ML,12,0.057625,1
+"spike (0, ±2)",10,squared,12,0.083,1
+"spike (0, ±2)",10,ML,12,0.064708,1
+none,4,ML,13,0.042917,1
+none,4,squared,13,0.049625,1
+none,6,ML,13,0.049833,1
+none,6,squared,13,0.060125,1
+none,8,ML,13,0.058375,1
+none,8,squared,13,0.070958,1
+none,10,squared,13,0.082834,1
+none,10,ML,13,0.06575,1
+CBD eta=1,4,squared,13,0.051167,0
+CBD eta=1,4,ML,13,0.041333,0
+CBD eta=1,6,squared,13,0.097292,1
+CBD eta=1,6,ML,13,0.056833,1
+CBD eta=1,8,squared,13,0.076834,1
+CBD eta=1,8,ML,13,0.059083,1
+CBD eta=1,10,squared,13,0.080958,1
+CBD eta=1,10,ML,13,0.069083,1
+CBD eta=2,4,squared,13,0.059084,0
+CBD eta=2,4,ML,13,0.041875,0
+CBD eta=2,6,squared,13,0.062083,0
+CBD eta=2,6,ML,13,0.04975,0
+CBD eta=2,8,ML,13,0.058291,1
+CBD eta=2,8,squared,13,0.070875,0
+CBD eta=2,10,squared,13,0.084458,1
+CBD eta=2,10,ML,13,0.065625,1
+CBD eta=4,4,squared,13,0.0515,1
+CBD eta=4,4,ML,13,0.044834,1
+CBD eta=4,6,squared,13,0.06075,1
+CBD eta=4,6,ML,13,0.050917,1
+CBD eta=4,8,ML,13,0.05975,1
+CBD eta=4,8,squared,13,0.070333,1
+CBD eta=4,10,ML,13,0.066333,1
+CBD eta=4,10,squared,13,0.081333,1
+Gaussian-like sigma=1,4,ML,13,0.045166,0
+Gaussian-like sigma=1,4,squared,13,0.049125,0
+Gaussian-like sigma=1,6,ML,13,0.052084,1
+Gaussian-like sigma=1,6,squared,13,0.06,1
+Gaussian-like sigma=1,8,ML,13,0.058791,1
+Gaussian-like sigma=1,8,squared,13,0.07075,1
+Gaussian-like sigma=1,10,ML,13,0.066375,1
+Gaussian-like sigma=1,10,squared,13,0.082583,1
+"uniform [-2,2]",4,squared,13,0.051167,0
+"uniform [-2,2]",4,ML,13,0.041916,0
+"uniform [-2,2]",6,squared,13,0.061333,0
+"uniform [-2,2]",6,ML,13,0.049084,0
+"uniform [-2,2]",8,squared,13,0.071209,0
+"uniform [-2,2]",8,ML,13,0.0565,1
+"uniform [-2,2]",10,squared,13,0.082042,1
+"uniform [-2,2]",10,ML,13,0.095042,1
+"spike (0, ±2)",4,squared,13,0.060292,0
+"spike (0, ±2)",4,ML,13,0.044709,1
+"spike (0, ±2)",6,squared,13,0.087792,1
+"spike (0, ±2)",6,ML,13,0.058208,1
+"spike (0, ±2)",8,ML,13,0.068083,1
+"spike (0, ±2)",8,squared,13,0.088708,1
+"spike (0, ±2)",10,squared,13,0.099208,1
+"spike (0, ±2)",10,ML,13,0.075291,1
+none,4,ML,14,0.044166,1
+none,4,squared,14,0.050625,1
+none,6,ML,14,0.059625,1
+none,6,squared,14,0.078083,1
+none,8,squared,14,0.08475,1
+none,8,ML,14,0.066333,1
+none,10,squared,14,0.098916,1
+none,10,ML,14,0.073708,1
+CBD eta=1,4,squared,14,0.050834,0
+CBD eta=1,4,ML,14,0.040791,0
+CBD eta=1,6,squared,14,0.072209,1
+CBD eta=1,6,ML,14,0.056209,1
+CBD eta=1,8,squared,14,0.084917,1
+CBD eta=1,8,ML,14,0.061958,1
+CBD eta=1,10,ML,14,0.064125,1
+CBD eta=1,10,squared,14,0.098208,1
+CBD eta=2,4,squared,14,0.050875,0
+CBD eta=2,4,ML,14,0.041083,0
+CBD eta=2,6,ML,14,0.060708,0
+CBD eta=2,6,squared,14,0.07475,0
+CBD eta=2,8,ML,14,0.065875,1
+CBD eta=2,8,squared,14,0.082041,1
+CBD eta=2,10,ML,14,0.075417,1
+CBD eta=2,10,squared,14,0.09925,1
+CBD eta=4,4,ML,14,0.045958,0
+CBD eta=4,4,squared,14,0.049375,0
+CBD eta=4,6,squared,14,0.081333,0
+CBD eta=4,6,ML,14,0.060958,0
+CBD eta=4,8,ML,14,0.068083,1
+CBD eta=4,8,squared,14,0.086417,1
+CBD eta=4,10,squared,14,0.0955,1
+CBD eta=4,10,ML,14,0.073292,1
+Gaussian-like sigma=1,4,squared,14,0.050458,0
+Gaussian-like sigma=1,4,ML,14,0.047417,0
+Gaussian-like sigma=1,6,ML,14,0.067625,1
+Gaussian-like sigma=1,6,squared,14,0.082209,1
+Gaussian-like sigma=1,8,squared,14,0.086083,1
+Gaussian-like sigma=1,8,ML,14,0.067458,1
+Gaussian-like sigma=1,10,squared,14,0.102,1
+Gaussian-like sigma=1,10,ML,14,0.074458,1
+"uniform [-2,2]",4,squared,14,0.050542,0
+"uniform [-2,2]",4,ML,14,0.041,0
+"uniform [-2,2]",6,squared,14,0.075542,0
+"uniform [-2,2]",6,ML,14,0.057125,0
+"uniform [-2,2]",8,squared,14,0.085542,0
+"uniform [-2,2]",8,ML,14,0.065042,0
+"uniform [-2,2]",10,ML,14,0.06875,1
+"uniform [-2,2]",10,squared,14,0.095958,0
+"spike (0, ±2)",4,squared,14,0.051375,0
+"spike (0, ±2)",4,ML,14,0.044042,0
+"spike (0, ±2)",6,squared,14,0.069625,0
+"spike (0, ±2)",6,ML,14,0.054459,1
+"spike (0, ±2)",8,squared,14,0.079375,0
+"spike (0, ±2)",8,ML,14,0.061792,1
+"spike (0, ±2)",10,squared,14,0.095209,0
+"spike (0, ±2)",10,ML,14,0.070375,1
+none,4,squared,15,0.048834,1
+none,4,ML,15,0.039083,1
+none,6,squared,15,0.068792,1
+none,6,ML,15,0.054666,1
+none,8,squared,15,0.083125,1
+none,8,ML,15,0.064958,1
+none,10,ML,15,0.065333,1
+none,10,squared,15,0.103083,1
+CBD eta=1,4,ML,15,0.041834,0
+CBD eta=1,4,squared,15,0.049,0
+CBD eta=1,6,squared,15,0.076625,1
+CBD eta=1,6,ML,15,0.056958,1
+CBD eta=1,8,ML,15,0.060083,1
+CBD eta=1,8,squared,15,0.083083,1
+CBD eta=1,10,ML,15,0.0715,1
+CBD eta=1,10,squared,15,0.091541,1
+CBD eta=2,4,squared,15,0.047042,0
+CBD eta=2,4,ML,15,0.038583,0
+CBD eta=2,6,ML,15,0.064625,0
+CBD eta=2,6,squared,15,0.072042,0
+CBD eta=2,8,squared,15,0.082708,1
+CBD eta=2,8,ML,15,0.0645,1
+CBD eta=2,10,ML,15,0.0685,1
+CBD eta=2,10,squared,15,0.097041,1
+CBD eta=4,4,ML,15,0.04475,0
+CBD eta=4,4,squared,15,0.049292,0
+CBD eta=4,6,ML,15,0.064958,0
+CBD eta=4,6,squared,15,0.07575,0
+CBD eta=4,8,ML,15,0.065959,0
+CBD eta=4,8,squared,15,0.080666,0
+CBD eta=4,10,squared,15,0.099,0
+CBD eta=4,10,ML,15,0.073792,0
+Gaussian-like sigma=1,4,squared,15,0.050209,0
+Gaussian-like sigma=1,4,ML,15,0.043792,0
+Gaussian-like sigma=1,6,ML,15,0.054125,1
+Gaussian-like sigma=1,6,squared,15,0.073666,1
+Gaussian-like sigma=1,8,squared,15,0.084833,1
+Gaussian-like sigma=1,8,ML,15,0.07025,1
+Gaussian-like sigma=1,10,squared,15,0.094583,1
+Gaussian-like sigma=1,10,ML,15,0.074125,1
+"uniform [-2,2]",4,ML,15,0.042417,0
+"uniform [-2,2]",4,squared,15,0.048708,0
+"uniform [-2,2]",6,squared,15,0.076375,0
+"uniform [-2,2]",6,ML,15,0.057625,0
+"uniform [-2,2]",8,squared,15,0.083333,1
+"uniform [-2,2]",8,ML,15,0.064916,1
+"uniform [-2,2]",10,ML,15,0.083333,1
+"uniform [-2,2]",10,squared,15,0.096542,0
+"spike (0, ±2)",4,ML,15,0.04225,1
+"spike (0, ±2)",4,squared,15,0.048958,0
+"spike (0, ±2)",6,squared,15,0.072166,1
+"spike (0, ±2)",6,ML,15,0.056542,1
+"spike (0, ±2)",8,squared,15,0.083667,0
+"spike (0, ±2)",8,ML,15,0.063459,1
+"spike (0, ±2)",10,squared,15,0.095,1
+"spike (0, ±2)",10,ML,15,0.073375,1
+none,4,ML,16,0.041792,1
+none,4,squared,16,0.04975,1
+none,6,ML,16,0.058875,1
+none,6,squared,16,0.072541,1
+none,8,ML,16,0.064709,1
+none,8,squared,16,0.081917,1
+none,10,squared,16,0.095709,1
+none,10,ML,16,0.073458,1
+CBD eta=1,4,squared,16,0.049875,1
+CBD eta=1,4,ML,16,0.040542,1
+CBD eta=1,6,squared,16,0.071083,1
+CBD eta=1,6,ML,16,0.0565,1
+CBD eta=1,8,squared,16,0.084334,1
+CBD eta=1,8,ML,16,0.064167,1
+CBD eta=1,10,squared,16,0.095958,1
+CBD eta=1,10,ML,16,0.072875,1
+CBD eta=2,4,ML,16,0.042292,0
+CBD eta=2,4,squared,16,0.049,0
+CBD eta=2,6,ML,16,0.060667,1
+CBD eta=2,6,squared,16,0.073542,1
+CBD eta=2,8,squared,16,0.143584,1
+CBD eta=2,8,ML,16,0.059791,1
+CBD eta=2,10,ML,16,0.067667,1
+CBD eta=2,10,squared,16,0.082333,1
+CBD eta=4,4,squared,16,0.051542,0
+CBD eta=4,4,ML,16,0.043958,0
+CBD eta=4,6,squared,16,0.060958,1
+CBD eta=4,6,ML,16,0.050958,1
+CBD eta=4,8,squared,16,0.071791,1
+CBD eta=4,8,ML,16,0.059083,1
+CBD eta=4,10,squared,16,0.083458,1
+CBD eta=4,10,ML,16,0.066583,1
+Gaussian-like sigma=1,4,ML,16,0.045375,0
+Gaussian-like sigma=1,4,squared,16,0.04975,0
+Gaussian-like sigma=1,6,ML,16,0.051833,0
+Gaussian-like sigma=1,6,squared,16,0.059917,0
+Gaussian-like sigma=1,8,squared,16,0.071958,0
+Gaussian-like sigma=1,8,ML,16,0.05875,0
+Gaussian-like sigma=1,10,ML,16,0.068541,1
+Gaussian-like sigma=1,10,squared,16,0.081541,1
+"uniform [-2,2]",4,ML,16,0.0425,0
+"uniform [-2,2]",4,squared,16,0.049,0
+"uniform [-2,2]",6,ML,16,0.049625,0
+"uniform [-2,2]",6,squared,16,0.059542,0
+"uniform [-2,2]",8,ML,16,0.057,1
+"uniform [-2,2]",8,squared,16,0.071458,1
+"uniform [-2,2]",10,squared,16,0.083167,1
+"uniform [-2,2]",10,ML,16,0.064792,1
+"spike (0, ±2)",4,squared,16,0.05,0
+"spike (0, ±2)",4,ML,16,0.040958,1
+"spike (0, ±2)",6,ML,16,0.049375,1
+"spike (0, ±2)",6,squared,16,0.059417,1
+"spike (0, ±2)",8,ML,16,0.057667,1
+"spike (0, ±2)",8,squared,16,0.070291,1
+"spike (0, ±2)",10,ML,16,0.065292,1
+"spike (0, ±2)",10,squared,16,0.0815,1
+none,4,ML,17,0.043917,1
+none,4,squared,17,0.049709,1
+none,6,ML,17,0.059667,1
+none,6,squared,17,0.074792,1
+none,8,ML,17,0.069042,1
+none,8,squared,17,0.084291,1
+none,10,squared,17,0.096666,1
+none,10,ML,17,0.072042,1
+CBD eta=1,4,ML,17,0.045542,0
+CBD eta=1,4,squared,17,0.049041,0
+CBD eta=1,6,squared,17,0.073333,1
+CBD eta=1,6,ML,17,0.056583,1
+CBD eta=1,8,ML,17,0.068125,1
+CBD eta=1,8,squared,17,0.083917,1
+CBD eta=1,10,squared,17,0.100834,1
+CBD eta=1,10,ML,17,0.072792,1
+CBD eta=2,4,squared,17,0.056583,0
+CBD eta=2,4,ML,17,0.041583,0
+CBD eta=2,6,squared,17,0.077833,1
+CBD eta=2,6,ML,17,0.057,1
+CBD eta=2,8,squared,17,0.084042,1
+CBD eta=2,8,ML,17,0.064833,1
+CBD eta=2,10,ML,17,0.065583,1
+CBD eta=2,10,squared,17,0.082958,1
+CBD eta=4,4,ML,17,0.04575,0
+CBD eta=4,4,squared,17,0.049333,0
+CBD eta=4,6,squared,17,0.060833,0
+CBD eta=4,6,ML,17,0.051333,0
+CBD eta=4,8,squared,17,0.071625,1
+CBD eta=4,8,ML,17,0.058708,1
+CBD eta=4,10,squared,17,0.084083,1
+CBD eta=4,10,ML,17,0.066042,1
+Gaussian-like sigma=1,4,squared,17,0.114583,1
+Gaussian-like sigma=1,4,ML,17,0.053333,1
+Gaussian-like sigma=1,6,squared,17,0.074208,1
+Gaussian-like sigma=1,6,ML,17,0.054417,1
+Gaussian-like sigma=1,8,ML,17,0.065583,1
+Gaussian-like sigma=1,8,squared,17,0.07325,1
+Gaussian-like sigma=1,10,squared,17,0.0915,1
+Gaussian-like sigma=1,10,ML,17,0.073084,1
+"uniform [-2,2]",4,ML,17,0.044167,0
+"uniform [-2,2]",4,squared,17,0.050375,0
+"uniform [-2,2]",6,ML,17,0.050375,1
+"uniform [-2,2]",6,squared,17,0.0685,0
+"uniform [-2,2]",8,squared,17,0.077417,1
+"uniform [-2,2]",8,ML,17,0.06125,1
+"uniform [-2,2]",10,ML,17,0.066334,1
+"uniform [-2,2]",10,squared,17,0.08725,1
+"spike (0, ±2)",4,ML,17,0.042584,1
+"spike (0, ±2)",4,squared,17,0.062625,1
+"spike (0, ±2)",6,squared,17,0.060667,1
+"spike (0, ±2)",6,ML,17,0.049125,1
+"spike (0, ±2)",8,ML,17,0.057625,1
+"spike (0, ±2)",8,squared,17,0.073334,1
+"spike (0, ±2)",10,ML,17,0.065417,1
+"spike (0, ±2)",10,squared,17,0.091708,1
+none,4,squared,18,0.049666,1
+none,4,ML,18,0.039583,1
+none,6,ML,18,0.048,1
+none,6,squared,18,0.058291,1
+none,8,squared,18,0.072375,1
+none,8,ML,18,0.054125,1
+none,10,squared,18,0.079333,1
+none,10,ML,18,0.062791,1
+CBD eta=1,4,squared,18,0.047916,1
+CBD eta=1,4,ML,18,0.046125,1
+CBD eta=1,6,ML,18,0.0495,1
+CBD eta=1,6,squared,18,0.063208,1
+CBD eta=1,8,squared,18,0.078042,1
+CBD eta=1,8,ML,18,0.059167,1
+CBD eta=1,10,ML,18,0.06775,1
+CBD eta=1,10,squared,18,0.086625,1
+CBD eta=2,4,squared,18,0.053208,0
+CBD eta=2,4,ML,18,0.041458,0
+CBD eta=2,6,ML,18,0.049,0
+CBD eta=2,6,squared,18,0.06325,0
+CBD eta=2,8,squared,18,0.070958,1
+CBD eta=2,8,ML,18,0.056208,1
+CBD eta=2,10,squared,18,0.083167,1
+CBD eta=2,10,ML,18,0.065166,1
+CBD eta=4,4,ML,18,0.044708,0
+CBD eta=4,4,squared,18,0.055083,0
+CBD eta=4,6,ML,18,0.051709,0
+CBD eta=4,6,squared,18,0.073333,0
+CBD eta=4,8,ML,18,0.066167,1
+CBD eta=4,8,squared,18,0.078375,1
+CBD eta=4,10,ML,18,0.066791,1
+CBD eta=4,10,squared,18,0.087542,1
+Gaussian-like sigma=1,4,squared,18,0.055417,0
+Gaussian-like sigma=1,4,ML,18,0.043792,0
+Gaussian-like sigma=1,6,ML,18,0.051833,0
+Gaussian-like sigma=1,6,squared,18,0.071875,0
+Gaussian-like sigma=1,8,ML,18,0.075625,0
+Gaussian-like sigma=1,8,squared,18,0.069958,0
+Gaussian-like sigma=1,10,ML,18,0.089333,0
+Gaussian-like sigma=1,10,squared,18,0.091458,0
+"uniform [-2,2]",4,ML,18,0.042417,1
+"uniform [-2,2]",4,squared,18,0.049167,0
+"uniform [-2,2]",6,squared,18,0.060792,0
+"uniform [-2,2]",6,ML,18,0.048958,1
+"uniform [-2,2]",8,ML,18,0.0575,1
+"uniform [-2,2]",8,squared,18,0.066459,1
+"uniform [-2,2]",10,squared,18,0.078041,1
+"uniform [-2,2]",10,ML,18,0.060542,1
+"spike (0, ±2)",4,ML,18,0.038917,1
+"spike (0, ±2)",4,squared,18,0.046292,0
+"spike (0, ±2)",6,squared,18,0.056875,0
+"spike (0, ±2)",6,ML,18,0.045375,1
+"spike (0, ±2)",8,ML,18,0.054459,1
+"spike (0, ±2)",8,squared,18,0.077125,1
+"spike (0, ±2)",10,squared,18,0.088458,1
+"spike (0, ±2)",10,ML,18,0.0655,1
+none,4,squared,19,0.06175,1
+none,4,ML,19,0.040459,1
+none,6,ML,19,0.049583,1
+none,6,squared,19,0.059792,1
+none,8,squared,19,0.077041,1
+none,8,ML,19,0.056792,1
+none,10,squared,19,0.094375,1
+none,10,ML,19,0.067792,1
+CBD eta=1,4,ML,19,0.041791,0
+CBD eta=1,4,squared,19,0.052667,0
+CBD eta=1,6,ML,19,0.049625,1
+CBD eta=1,6,squared,19,0.059375,1
+CBD eta=1,8,ML,19,0.056959,1
+CBD eta=1,8,squared,19,0.073416,1
+CBD eta=1,10,squared,19,0.082208,1
+CBD eta=1,10,ML,19,0.064542,1
+CBD eta=2,4,squared,19,0.049917,0
+CBD eta=2,4,ML,19,0.040917,0
+CBD eta=2,6,squared,19,0.06625,1
+CBD eta=2,6,ML,19,0.051583,1
+CBD eta=2,8,squared,19,0.071584,1
+CBD eta=2,8,ML,19,0.056875,1
+CBD eta=2,10,squared,19,0.082292,1
+CBD eta=2,10,ML,19,0.064458,1
+CBD eta=4,4,ML,19,0.042125,0
+CBD eta=4,4,squared,19,0.04625,0
+CBD eta=4,6,squared,19,0.056708,0
+CBD eta=4,6,ML,19,0.0525,0
+CBD eta=4,8,ML,19,0.062583,0
+CBD eta=4,8,squared,19,0.070666,0
+CBD eta=4,10,ML,19,0.067166,1
+CBD eta=4,10,squared,19,0.081333,1
+Gaussian-like sigma=1,4,ML,19,0.044291,0
+Gaussian-like sigma=1,4,squared,19,0.04925,0
+Gaussian-like sigma=1,6,squared,19,0.059083,0
+Gaussian-like sigma=1,6,ML,19,0.049,0
+Gaussian-like sigma=1,8,squared,19,0.078334,1
+Gaussian-like sigma=1,8,ML,19,0.058833,1
+Gaussian-like sigma=1,10,ML,19,0.067208,1
+Gaussian-like sigma=1,10,squared,19,0.080625,1
+"uniform [-2,2]",4,squared,19,0.056792,0
+"uniform [-2,2]",4,ML,19,0.040875,0
+"uniform [-2,2]",6,squared,19,0.060791,0
+"uniform [-2,2]",6,ML,19,0.049125,0
+"uniform [-2,2]",8,squared,19,0.071333,0
+"uniform [-2,2]",8,ML,19,0.055375,0
+"uniform [-2,2]",10,ML,19,0.060834,1
+"uniform [-2,2]",10,squared,19,0.075958,0
+"spike (0, ±2)",4,squared,19,0.05,0
+"spike (0, ±2)",4,ML,19,0.048959,0
+"spike (0, ±2)",6,ML,19,0.049709,1
+"spike (0, ±2)",6,squared,19,0.060125,0
+"spike (0, ±2)",8,ML,19,0.056833,1
+"spike (0, ±2)",8,squared,19,0.071,1
+"spike (0, ±2)",10,squared,19,0.093333,1
+"spike (0, ±2)",10,ML,19,0.068625,1
+none,4,ML,20,0.041917,1
+none,4,squared,20,0.048875,1
+none,6,squared,20,0.060833,1
+none,6,ML,20,0.048666,1
+none,8,squared,20,0.071542,1
+none,8,ML,20,0.05625,1
+none,10,ML,20,0.06525,1
+none,10,squared,20,0.087584,1
+CBD eta=1,4,squared,20,0.050291,0
+CBD eta=1,4,ML,20,0.043917,0
+CBD eta=1,6,squared,20,0.060958,1
+CBD eta=1,6,ML,20,0.048417,1
+CBD eta=1,8,squared,20,0.07375,1
+CBD eta=1,8,ML,20,0.056125,1
+CBD eta=1,10,squared,20,0.090792,1
+CBD eta=1,10,ML,20,0.064666,1
+CBD eta=2,4,ML,20,0.041583,0
+CBD eta=2,4,squared,20,0.048792,0
+CBD eta=2,6,squared,20,0.074542,1
+CBD eta=2,6,ML,20,0.05,1
+CBD eta=2,8,ML,20,0.058958,1
+CBD eta=2,8,squared,20,0.071917,1
+CBD eta=2,10,ML,20,0.066333,1
+CBD eta=2,10,squared,20,0.0815,1
+CBD eta=4,4,ML,20,0.046125,0
+CBD eta=4,4,squared,20,0.048083,0
+CBD eta=4,6,ML,20,0.057166,0
+CBD eta=4,6,squared,20,0.06075,0
+CBD eta=4,8,squared,20,0.071875,1
+CBD eta=4,8,ML,20,0.058875,1
+CBD eta=4,10,ML,20,0.067416,1
+CBD eta=4,10,squared,20,0.081542,1
+Gaussian-like sigma=1,4,squared,20,0.05075,1
+Gaussian-like sigma=1,4,ML,20,0.043875,1
+Gaussian-like sigma=1,6,squared,20,0.060625,1
+Gaussian-like sigma=1,6,ML,20,0.050917,1
+Gaussian-like sigma=1,8,ML,20,0.0595,1
+Gaussian-like sigma=1,8,squared,20,0.070291,1
+Gaussian-like sigma=1,10,ML,20,0.067458,1
+Gaussian-like sigma=1,10,squared,20,0.081,1
+"uniform [-2,2]",4,squared,20,0.050083,0
+"uniform [-2,2]",4,ML,20,0.041375,0
+"uniform [-2,2]",6,squared,20,0.06075,0
+"uniform [-2,2]",6,ML,20,0.049083,0
+"uniform [-2,2]",8,squared,20,0.071875,0
+"uniform [-2,2]",8,ML,20,0.0575,1
+"uniform [-2,2]",10,squared,20,0.08275,0
+"uniform [-2,2]",10,ML,20,0.064792,1
+"spike (0, ±2)",4,squared,20,0.050292,0
+"spike (0, ±2)",4,ML,20,0.040667,1
+"spike (0, ±2)",6,squared,20,0.061292,0
+"spike (0, ±2)",6,ML,20,0.048667,1
+"spike (0, ±2)",8,ML,20,0.057625,1
+"spike (0, ±2)",8,squared,20,0.071041,0
+"spike (0, ±2)",10,ML,20,0.082959,1
+"spike (0, ±2)",10,squared,20,0.08275,1
+none,4,squared,21,0.0545,1
+none,4,ML,21,0.041084,1
+none,6,squared,21,0.060958,1
+none,6,ML,21,0.049083,1
+none,8,ML,21,0.071167,1
+none,8,squared,21,0.07025,1
+none,10,squared,21,0.095417,1
+none,10,ML,21,0.06925,1
+CBD eta=1,4,squared,21,0.050458,1
+CBD eta=1,4,ML,21,0.041,1
+CBD eta=1,6,ML,21,0.065,1
+CBD eta=1,6,squared,21,0.064917,1
+CBD eta=1,8,ML,21,0.059167,1
+CBD eta=1,8,squared,21,0.071584,1
+CBD eta=1,10,ML,21,0.066917,1
+CBD eta=1,10,squared,21,0.082625,1
+CBD eta=2,4,ML,21,0.044125,1
+CBD eta=2,4,squared,21,0.050333,1
+CBD eta=2,6,ML,21,0.05025,1
+CBD eta=2,6,squared,21,0.060416,1
+CBD eta=2,8,squared,21,0.071375,1
+CBD eta=2,8,ML,21,0.058167,1
+CBD eta=2,10,ML,21,0.066375,1
+CBD eta=2,10,squared,21,0.082458,1
+CBD eta=4,4,squared,21,0.051625,0
+CBD eta=4,4,ML,21,0.04475,0
+CBD eta=4,6,ML,21,0.052417,0
+CBD eta=4,6,squared,21,0.060583,0
+CBD eta=4,8,ML,21,0.059542,0
+CBD eta=4,8,squared,21,0.070834,0
+CBD eta=4,10,squared,21,0.102375,0
+CBD eta=4,10,ML,21,0.066041,0
+Gaussian-like sigma=1,4,ML,21,0.045375,0
+Gaussian-like sigma=1,4,squared,21,0.049541,0
+Gaussian-like sigma=1,6,ML,21,0.053166,0
+Gaussian-like sigma=1,6,squared,21,0.060333,0
+Gaussian-like sigma=1,8,squared,21,0.071291,1
+Gaussian-like sigma=1,8,ML,21,0.058916,1
+Gaussian-like sigma=1,10,squared,21,0.083083,1
+Gaussian-like sigma=1,10,ML,21,0.066541,1
+"uniform [-2,2]",4,squared,21,0.050708,0
+"uniform [-2,2]",4,ML,21,0.041917,0
+"uniform [-2,2]",6,squared,21,0.060417,0
+"uniform [-2,2]",6,ML,21,0.049459,0
+"uniform [-2,2]",8,ML,21,0.058208,1
+"uniform [-2,2]",8,squared,21,0.067666,0
+"uniform [-2,2]",10,ML,21,0.063333,1
+"uniform [-2,2]",10,squared,21,0.079,0
+"spike (0, ±2)",4,ML,21,0.040375,1
+"spike (0, ±2)",4,squared,21,0.047292,1
+"spike (0, ±2)",6,ML,21,0.054875,1
+"spike (0, ±2)",6,squared,21,0.060042,1
+"spike (0, ±2)",8,ML,21,0.057958,1
+"spike (0, ±2)",8,squared,21,0.070709,1
+"spike (0, ±2)",10,squared,21,0.080667,1
+"spike (0, ±2)",10,ML,21,0.062833,1
+none,4,squared,22,0.051833,1
+none,4,ML,22,0.043541,1
+none,6,squared,22,0.061166,1
+none,6,ML,22,0.048875,1
+none,8,squared,22,0.072042,1
+none,8,ML,22,0.057167,1
+none,10,ML,22,0.066292,1
+none,10,squared,22,0.07875,1
+CBD eta=1,4,squared,22,0.047333,1
+CBD eta=1,4,ML,22,0.038916,1
+CBD eta=1,6,squared,22,0.057459,1
+CBD eta=1,6,ML,22,0.049625,1
+CBD eta=1,8,squared,22,0.073625,1
+CBD eta=1,8,ML,22,0.054792,1
+CBD eta=1,10,squared,22,0.079708,1
+CBD eta=1,10,ML,22,0.070167,1
+CBD eta=2,4,squared,22,0.050333,0
+CBD eta=2,4,ML,22,0.041792,0
+CBD eta=2,6,ML,22,0.05,0
+CBD eta=2,6,squared,22,0.059791,0
+CBD eta=2,8,squared,22,0.071042,1
+CBD eta=2,8,ML,22,0.056291,1
+CBD eta=2,10,squared,22,0.082292,1
+CBD eta=2,10,ML,22,0.064666,1
+CBD eta=4,4,ML,22,0.04475,0
+CBD eta=4,4,squared,22,0.049625,0
+CBD eta=4,6,squared,22,0.06075,1
+CBD eta=4,6,ML,22,0.050917,1
+CBD eta=4,8,ML,22,0.058542,1
+CBD eta=4,8,squared,22,0.070375,1
+CBD eta=4,10,squared,22,0.082542,1
+CBD eta=4,10,ML,22,0.065958,1
+Gaussian-like sigma=1,4,squared,22,0.050125,0
+Gaussian-like sigma=1,4,ML,22,0.044042,0
+Gaussian-like sigma=1,6,ML,22,0.052,0
+Gaussian-like sigma=1,6,squared,22,0.064042,0
+Gaussian-like sigma=1,8,ML,22,0.058542,0
+Gaussian-like sigma=1,8,squared,22,0.07,0
+Gaussian-like sigma=1,10,ML,22,0.067708,1
+Gaussian-like sigma=1,10,squared,22,0.082084,1
+"uniform [-2,2]",4,squared,22,0.049917,0
+"uniform [-2,2]",4,ML,22,0.044958,0
+"uniform [-2,2]",6,ML,22,0.056417,0
+"uniform [-2,2]",6,squared,22,0.060042,0
+"uniform [-2,2]",8,squared,22,0.070833,1
+"uniform [-2,2]",8,ML,22,0.056625,1
+"uniform [-2,2]",10,squared,22,0.081833,1
+"uniform [-2,2]",10,ML,22,0.06525,1
+"spike (0, ±2)",4,squared,22,0.050167,0
+"spike (0, ±2)",4,ML,22,0.040625,1
+"spike (0, ±2)",6,ML,22,0.049542,1
+"spike (0, ±2)",6,squared,22,0.059625,1
+"spike (0, ±2)",8,squared,22,0.071458,1
+"spike (0, ±2)",8,ML,22,0.057333,1
+"spike (0, ±2)",10,squared,22,0.083208,1
+"spike (0, ±2)",10,ML,22,0.064708,1
+none,4,squared,23,0.050875,1
+none,4,ML,23,0.041291,1
+none,6,squared,23,0.061209,1
+none,6,ML,23,0.048667,1
+none,8,ML,23,0.058625,1
+none,8,squared,23,0.071375,1
+none,10,ML,23,0.066542,1
+none,10,squared,23,0.081792,1
+CBD eta=1,4,ML,23,0.042167,0
+CBD eta=1,4,squared,23,0.047667,0
+CBD eta=1,6,ML,23,0.054959,1
+CBD eta=1,6,squared,23,0.059667,1
+CBD eta=1,8,ML,23,0.057,1
+CBD eta=1,8,squared,23,0.070542,1
+CBD eta=1,10,squared,23,0.081375,1
+CBD eta=1,10,ML,23,0.062125,1
+CBD eta=2,4,ML,23,0.040166,0
+CBD eta=2,4,squared,23,0.04725,0
+CBD eta=2,6,squared,23,0.061875,0
+CBD eta=2,6,ML,23,0.049,0
+CBD eta=2,8,ML,23,0.058,1
+CBD eta=2,8,squared,23,0.070375,1
+CBD eta=2,10,squared,23,0.082416,1
+CBD eta=2,10,ML,23,0.065459,1
+CBD eta=4,4,ML,23,0.043,0
+CBD eta=4,4,squared,23,0.047125,0
+CBD eta=4,6,squared,23,0.058334,0
+CBD eta=4,6,ML,23,0.056333,0
+CBD eta=4,8,ML,23,0.05925,0
+CBD eta=4,8,squared,23,0.070583,0
+CBD eta=4,10,squared,23,0.082667,0
+CBD eta=4,10,ML,23,0.066,0
+Gaussian-like sigma=1,4,squared,23,0.048042,0
+Gaussian-like sigma=1,4,ML,23,0.042042,0
+Gaussian-like sigma=1,6,squared,23,0.061875,0
+Gaussian-like sigma=1,6,ML,23,0.053417,0
+Gaussian-like sigma=1,8,squared,23,0.071417,1
+Gaussian-like sigma=1,8,ML,23,0.05825,1
+Gaussian-like sigma=1,10,squared,23,0.082667,1
+Gaussian-like sigma=1,10,ML,23,0.063,1
+"uniform [-2,2]",4,squared,23,0.048292,0
+"uniform [-2,2]",4,ML,23,0.039833,0
+"uniform [-2,2]",6,ML,23,0.047541,0
+"uniform [-2,2]",6,squared,23,0.057792,0
+"uniform [-2,2]",8,squared,23,0.068333,0
+"uniform [-2,2]",8,ML,23,0.061333,0
+"uniform [-2,2]",10,ML,23,0.065958,1
+"uniform [-2,2]",10,squared,23,0.081916,1
+"spike (0, ±2)",4,squared,23,0.050375,0
+"spike (0, ±2)",4,ML,23,0.041042,1
+"spike (0, ±2)",6,ML,23,0.049584,1
+"spike (0, ±2)",6,squared,23,0.059209,0
+"spike (0, ±2)",8,squared,23,0.071458,1
+"spike (0, ±2)",8,ML,23,0.054958,1
+"spike (0, ±2)",10,ML,23,0.076791,1
+"spike (0, ±2)",10,squared,23,0.081125,1
+none,4,ML,24,0.042333,1
+none,4,squared,24,0.049583,1
+none,6,squared,24,0.058167,1
+none,6,ML,24,0.047084,1
+none,8,ML,24,0.055208,1
+none,8,squared,24,0.068708,1
+none,10,ML,24,0.062708,1
+none,10,squared,24,0.078083,1
+CBD eta=1,4,squared,24,0.048083,0
+CBD eta=1,4,ML,24,0.039416,0
+CBD eta=1,6,squared,24,0.058292,1
+CBD eta=1,6,ML,24,0.04775,1
+CBD eta=1,8,squared,24,0.068709,1
+CBD eta=1,8,ML,24,0.054333,1
+CBD eta=1,10,ML,24,0.069875,1
+CBD eta=1,10,squared,24,0.081292,1
+CBD eta=2,4,ML,24,0.041792,0
+CBD eta=2,4,squared,24,0.048917,0
+CBD eta=2,6,ML,24,0.049833,1
+CBD eta=2,6,squared,24,0.059666,1
+CBD eta=2,8,ML,24,0.05775,1
+CBD eta=2,8,squared,24,0.070208,1
+CBD eta=2,10,ML,24,0.107083,1
+CBD eta=2,10,squared,24,0.081708,1
+CBD eta=4,4,ML,24,0.044583,0
+CBD eta=4,4,squared,24,0.049,0
+CBD eta=4,6,squared,24,0.0605,1
+CBD eta=4,6,ML,24,0.050542,1
+CBD eta=4,8,squared,24,0.070833,0
+CBD eta=4,8,ML,24,0.058625,0
+CBD eta=4,10,squared,24,0.087375,1
+CBD eta=4,10,ML,24,0.065792,1
+Gaussian-like sigma=1,4,squared,24,0.05075,0
+Gaussian-like sigma=1,4,ML,24,0.043333,0
+Gaussian-like sigma=1,6,ML,24,0.051792,0
+Gaussian-like sigma=1,6,squared,24,0.06,0
+Gaussian-like sigma=1,8,ML,24,0.059667,0
+Gaussian-like sigma=1,8,squared,24,0.070167,0
+Gaussian-like sigma=1,10,ML,24,0.067958,1
+Gaussian-like sigma=1,10,squared,24,0.081708,1
+"uniform [-2,2]",4,ML,24,0.042083,0
+"uniform [-2,2]",4,squared,24,0.049416,0
+"uniform [-2,2]",6,ML,24,0.050334,0
+"uniform [-2,2]",6,squared,24,0.063208,0
+"uniform [-2,2]",8,squared,24,0.068709,0
+"uniform [-2,2]",8,ML,24,0.061125,1
+"uniform [-2,2]",10,ML,24,0.065958,1
+"uniform [-2,2]",10,squared,24,0.081209,1
+"spike (0, ±2)",4,squared,24,0.050666,0
+"spike (0, ±2)",4,ML,24,0.041125,0
+"spike (0, ±2)",6,squared,24,0.060333,0
+"spike (0, ±2)",6,ML,24,0.04875,1
+"spike (0, ±2)",8,ML,24,0.057166,1
+"spike (0, ±2)",8,squared,24,0.071625,1
+"spike (0, ±2)",10,squared,24,0.081875,1
+"spike (0, ±2)",10,ML,24,0.065333,1
+none,4,ML,25,0.042583,0
+none,4,squared,25,0.094,0
+none,6,squared,25,0.066208,1
+none,6,ML,25,0.050208,1
+none,8,ML,25,0.059333,1
+none,8,squared,25,0.075375,1
+none,10,ML,25,0.066209,1
+none,10,squared,25,0.081708,1
+CBD eta=1,4,ML,25,0.046,0
+CBD eta=1,4,squared,25,0.049375,0
+CBD eta=1,6,squared,25,0.061166,1
+CBD eta=1,6,ML,25,0.049166,1
+CBD eta=1,8,squared,25,0.071709,1
+CBD eta=1,8,ML,25,0.057,1
+CBD eta=1,10,ML,25,0.066334,1
+CBD eta=1,10,squared,25,0.082375,1
+CBD eta=2,4,squared,25,0.050375,0
+CBD eta=2,4,ML,25,0.041459,0
+CBD eta=2,6,squared,25,0.057708,1
+CBD eta=2,6,ML,25,0.045958,1
+CBD eta=2,8,ML,25,0.062542,1
+CBD eta=2,8,squared,25,0.068417,1
+CBD eta=2,10,squared,25,0.079708,1
+CBD eta=2,10,ML,25,0.067333,1
+CBD eta=4,4,squared,25,0.050875,0
+CBD eta=4,4,ML,25,0.044083,0
+CBD eta=4,6,ML,25,0.052333,0
+CBD eta=4,6,squared,25,0.0625,0
+CBD eta=4,8,ML,25,0.0605,0
+CBD eta=4,8,squared,25,0.070834,0
+CBD eta=4,10,ML,25,0.067042,0
+CBD eta=4,10,squared,25,0.081583,0
+Gaussian-like sigma=1,4,ML,25,0.045416,0
+Gaussian-like sigma=1,4,squared,25,0.049208,0
+Gaussian-like sigma=1,6,ML,25,0.052417,0
+Gaussian-like sigma=1,6,squared,25,0.060042,0
+Gaussian-like sigma=1,8,ML,25,0.082208,1
+Gaussian-like sigma=1,8,squared,25,0.070542,1
+Gaussian-like sigma=1,10,ML,25,0.067917,1
+Gaussian-like sigma=1,10,squared,25,0.082083,1
+"uniform [-2,2]",4,squared,25,0.050542,0
+"uniform [-2,2]",4,ML,25,0.041167,0
+"uniform [-2,2]",6,squared,25,0.061917,0
+"uniform [-2,2]",6,ML,25,0.050458,0
+"uniform [-2,2]",8,ML,25,0.05825,0
+"uniform [-2,2]",8,squared,25,0.070792,0
+"uniform [-2,2]",10,squared,25,0.08175,1
+"uniform [-2,2]",10,ML,25,0.064834,1
+"spike (0, ±2)",4,squared,25,0.057458,0
+"spike (0, ±2)",4,ML,25,0.03825,0
+"spike (0, ±2)",6,ML,25,0.052417,1
+"spike (0, ±2)",6,squared,25,0.060167,1
+"spike (0, ±2)",8,squared,25,0.07075,1
+"spike (0, ±2)",8,ML,25,0.057959,1
+"spike (0, ±2)",10,ML,25,0.066167,1
+"spike (0, ±2)",10,squared,25,0.081959,1
+none,4,squared,26,0.050375,1
+none,4,ML,26,0.045125,1
+none,6,squared,26,0.060667,1
+none,6,ML,26,0.048583,1
+none,8,squared,26,0.071667,1
+none,8,ML,26,0.0575,1
+none,10,ML,26,0.070167,1
+none,10,squared,26,0.082166,1
+CBD eta=1,4,ML,26,0.041542,1
+CBD eta=1,4,squared,26,0.049375,1
+CBD eta=1,6,squared,26,0.061166,1
+CBD eta=1,6,ML,26,0.049083,1
+CBD eta=1,8,squared,26,0.070917,1
+CBD eta=1,8,ML,26,0.056625,1
+CBD eta=1,10,ML,26,0.065125,1
+CBD eta=1,10,squared,26,0.081917,1
+CBD eta=2,4,ML,26,0.045542,0
+CBD eta=2,4,squared,26,0.04925,0
+CBD eta=2,6,ML,26,0.050167,1
+CBD eta=2,6,squared,26,0.059666,1
+CBD eta=2,8,ML,26,0.0575,1
+CBD eta=2,8,squared,26,0.070333,1
+CBD eta=2,10,ML,26,0.06525,1
+CBD eta=2,10,squared,26,0.081166,1
+CBD eta=4,4,ML,26,0.04425,0
+CBD eta=4,4,squared,26,0.048875,0
+CBD eta=4,6,squared,26,0.060875,0
+CBD eta=4,6,ML,26,0.051375,0
+CBD eta=4,8,squared,26,0.07175,0
+CBD eta=4,8,ML,26,0.05775,0
+CBD eta=4,10,ML,26,0.067416,1
+CBD eta=4,10,squared,26,0.081208,1
+Gaussian-like sigma=1,4,ML,26,0.044833,0
+Gaussian-like sigma=1,4,squared,26,0.049125,0
+Gaussian-like sigma=1,6,ML,26,0.05225,1
+Gaussian-like sigma=1,6,squared,26,0.059667,1
+Gaussian-like sigma=1,8,squared,26,0.068667,1
+Gaussian-like sigma=1,8,ML,26,0.055791,1
+Gaussian-like sigma=1,10,squared,26,0.079583,1
+Gaussian-like sigma=1,10,ML,26,0.063125,1
+"uniform [-2,2]",4,ML,26,0.041167,0
+"uniform [-2,2]",4,squared,26,0.051333,0
+"uniform [-2,2]",6,squared,26,0.064958,0
+"uniform [-2,2]",6,ML,26,0.049042,0
+"uniform [-2,2]",8,squared,26,0.07075,0
+"uniform [-2,2]",8,ML,26,0.056917,1
+"uniform [-2,2]",10,squared,26,0.082625,1
+"uniform [-2,2]",10,ML,26,0.067708,1
+"spike (0, ±2)",4,squared,26,0.050167,0
+"spike (0, ±2)",4,ML,26,0.040666,1
+"spike (0, ±2)",6,ML,26,0.049459,1
+"spike (0, ±2)",6,squared,26,0.05975,1
+"spike (0, ±2)",8,ML,26,0.057666,1
+"spike (0, ±2)",8,squared,26,0.070292,1
+"spike (0, ±2)",10,ML,26,0.0655,1
+"spike (0, ±2)",10,squared,26,0.080833,1
+none,4,squared,27,0.050458,1
+none,4,ML,27,0.040917,1
+none,6,ML,27,0.05,1
+none,6,squared,27,0.059375,1
+none,8,ML,27,0.056792,1
+none,8,squared,27,0.071125,1
+none,10,squared,27,0.083375,1
+none,10,ML,27,0.065959,1
+CBD eta=1,4,squared,27,0.049916,0
+CBD eta=1,4,ML,27,0.040166,0
+CBD eta=1,6,ML,27,0.049833,1
+CBD eta=1,6,squared,27,0.05975,1
+CBD eta=1,8,ML,27,0.057167,1
+CBD eta=1,8,squared,27,0.070333,1
+CBD eta=1,10,ML,27,0.065208,1
+CBD eta=1,10,squared,27,0.081042,1
+CBD eta=2,4,squared,27,0.049958,0
+CBD eta=2,4,ML,27,0.04075,0
+CBD eta=2,6,ML,27,0.049167,0
+CBD eta=2,6,squared,27,0.059417,0
+CBD eta=2,8,squared,27,0.0715,1
+CBD eta=2,8,ML,27,0.057833,1
+CBD eta=2,10,ML,27,0.066042,1
+CBD eta=2,10,squared,27,0.082916,1
+CBD eta=4,4,squared,27,0.050292,0
+CBD eta=4,4,ML,27,0.043791,0
+CBD eta=4,6,ML,27,0.051584,0
+CBD eta=4,6,squared,27,0.060167,0
+CBD eta=4,8,squared,27,0.07125,0
+CBD eta=4,8,ML,27,0.057959,0
+CBD eta=4,10,squared,27,0.082375,0
+CBD eta=4,10,ML,27,0.0655,0
+Gaussian-like sigma=1,4,squared,27,0.049875,0
+Gaussian-like sigma=1,4,ML,27,0.043917,0
+Gaussian-like sigma=1,6,ML,27,0.052125,1
+Gaussian-like sigma=1,6,squared,27,0.060042,1
+Gaussian-like sigma=1,8,ML,27,0.059333,1
+Gaussian-like sigma=1,8,squared,27,0.070041,1
+Gaussian-like sigma=1,10,ML,27,0.066792,1
+Gaussian-like sigma=1,10,squared,27,0.082125,1
+"uniform [-2,2]",4,ML,27,0.042583,0
+"uniform [-2,2]",4,squared,27,0.04725,0
+"uniform [-2,2]",6,ML,27,0.047542,0
+"uniform [-2,2]",6,squared,27,0.057083,0
+"uniform [-2,2]",8,ML,27,0.055291,0
+"uniform [-2,2]",8,squared,27,0.075167,0
+"uniform [-2,2]",10,squared,27,0.082208,1
+"uniform [-2,2]",10,ML,27,0.065167,1
+"spike (0, ±2)",4,squared,27,0.05025,0
+"spike (0, ±2)",4,ML,27,0.040416,0
+"spike (0, ±2)",6,ML,27,0.049458,1
+"spike (0, ±2)",6,squared,27,0.059625,0
+"spike (0, ±2)",8,ML,27,0.058083,1
+"spike (0, ±2)",8,squared,27,0.069708,1
+"spike (0, ±2)",10,ML,27,0.06525,1
+"spike (0, ±2)",10,squared,27,0.081208,1
+none,4,squared,28,0.0485,1
+none,4,ML,28,0.03925,1
+none,6,ML,28,0.048959,1
+none,6,squared,28,0.06325,1
+none,8,ML,28,0.057708,1
+none,8,squared,28,0.070042,1
+none,10,squared,28,0.081584,1
+none,10,ML,28,0.065292,1
+CBD eta=1,4,ML,28,0.041584,1
+CBD eta=1,4,squared,28,0.049208,1
+CBD eta=1,6,ML,28,0.049542,1
+CBD eta=1,6,squared,28,0.059958,1
+CBD eta=1,8,ML,28,0.057375,1
+CBD eta=1,8,squared,28,0.071959,1
+CBD eta=1,10,ML,28,0.066,1
+CBD eta=1,10,squared,28,0.083542,1
+CBD eta=2,4,squared,28,0.050334,0
+CBD eta=2,4,ML,28,0.041041,0
+CBD eta=2,6,ML,28,0.049834,1
+CBD eta=2,6,squared,28,0.059,1
+CBD eta=2,8,ML,28,0.057417,1
+CBD eta=2,8,squared,28,0.070666,1
+CBD eta=2,10,ML,28,0.06575,1
+CBD eta=2,10,squared,28,0.08125,1
+CBD eta=4,4,ML,28,0.044083,0
+CBD eta=4,4,squared,28,0.048834,0
+CBD eta=4,6,squared,28,0.060167,0
+CBD eta=4,6,ML,28,0.051583,0
+CBD eta=4,8,ML,28,0.108666,0
+CBD eta=4,8,squared,28,0.098833,1
+CBD eta=4,10,squared,28,0.104541,0
+CBD eta=4,10,ML,28,0.077042,0
+Gaussian-like sigma=1,4,squared,28,0.055458,0
+Gaussian-like sigma=1,4,ML,28,0.050125,0
+Gaussian-like sigma=1,6,ML,28,0.064083,1
+Gaussian-like sigma=1,6,squared,28,0.090167,1
+Gaussian-like sigma=1,8,ML,28,0.061541,1
+Gaussian-like sigma=1,8,squared,28,0.072041,1
+Gaussian-like sigma=1,10,ML,28,0.067916,1
+Gaussian-like sigma=1,10,squared,28,0.081542,1
+"uniform [-2,2]",4,squared,28,0.056291,0
+"uniform [-2,2]",4,ML,28,0.041666,0
+"uniform [-2,2]",6,ML,28,0.050667,0
+"uniform [-2,2]",6,squared,28,0.059583,0
+"uniform [-2,2]",8,ML,28,0.057625,0
+"uniform [-2,2]",8,squared,28,0.070667,0
+"uniform [-2,2]",10,squared,28,0.083166,1
+"uniform [-2,2]",10,ML,28,0.065292,1
+"spike (0, ±2)",4,squared,28,0.050167,1
+"spike (0, ±2)",4,ML,28,0.040791,1
+"spike (0, ±2)",6,squared,28,0.060833,1
+"spike (0, ±2)",6,ML,28,0.04875,1
+"spike (0, ±2)",8,ML,28,0.057,1
+"spike (0, ±2)",8,squared,28,0.071209,1
+"spike (0, ±2)",10,ML,28,0.066417,1
+"spike (0, ±2)",10,squared,28,0.081208,1
+none,4,squared,29,0.050834,1
+none,4,ML,29,0.041167,1
+none,6,ML,29,0.054958,1
+none,6,squared,29,0.0605,1
+none,8,ML,29,0.058083,1
+none,8,squared,29,0.070542,1
+none,10,ML,29,0.065916,1
+none,10,squared,29,0.081417,1
+CBD eta=1,4,ML,29,0.043,0
+CBD eta=1,4,squared,29,0.0495,0
+CBD eta=1,6,squared,29,0.060875,1
+CBD eta=1,6,ML,29,0.048542,1
+CBD eta=1,8,squared,29,0.071416,1
+CBD eta=1,8,ML,29,0.057125,1
+CBD eta=1,10,squared,29,0.081875,1
+CBD eta=1,10,ML,29,0.065917,1
+CBD eta=2,4,ML,29,0.042167,0
+CBD eta=2,4,squared,29,0.049541,0
+CBD eta=2,6,squared,29,0.060333,0
+CBD eta=2,6,ML,29,0.048541,0
+CBD eta=2,8,squared,29,0.07,1
+CBD eta=2,8,ML,29,0.053041,1
+CBD eta=2,10,squared,29,0.081125,1
+CBD eta=2,10,ML,29,0.070709,1
+CBD eta=4,4,squared,29,0.0505,0
+CBD eta=4,4,ML,29,0.043833,0
+CBD eta=4,6,squared,29,0.060042,0
+CBD eta=4,6,ML,29,0.057792,0
+CBD eta=4,8,ML,29,0.059042,0
+CBD eta=4,8,squared,29,0.070625,0
+CBD eta=4,10,ML,29,0.066208,0
+CBD eta=4,10,squared,29,0.081708,0
+Gaussian-like sigma=1,4,ML,29,0.045,0
+Gaussian-like sigma=1,4,squared,29,0.049166,0
+Gaussian-like sigma=1,6,squared,29,0.061042,0
+Gaussian-like sigma=1,6,ML,29,0.051166,0
+Gaussian-like sigma=1,8,ML,29,0.058584,0
+Gaussian-like sigma=1,8,squared,29,0.070041,0
+Gaussian-like sigma=1,10,ML,29,0.067166,0
+Gaussian-like sigma=1,10,squared,29,0.089375,0
+"uniform [-2,2]",4,ML,29,0.042458,0
+"uniform [-2,2]",4,squared,29,0.049458,0
+"uniform [-2,2]",6,squared,29,0.06075,0
+"uniform [-2,2]",6,ML,29,0.049459,0
+"uniform [-2,2]",8,squared,29,0.070583,0
+"uniform [-2,2]",8,ML,29,0.056625,1
+"uniform [-2,2]",10,ML,29,0.066708,1
+"uniform [-2,2]",10,squared,29,0.081125,0
+"spike (0, ±2)",4,squared,29,0.050125,1
+"spike (0, ±2)",4,ML,29,0.040583,1
+"spike (0, ±2)",6,squared,29,0.060375,1
+"spike (0, ±2)",6,ML,29,0.048166,1
+"spike (0, ±2)",8,ML,29,0.057041,1
+"spike (0, ±2)",8,squared,29,0.069792,1
+"spike (0, ±2)",10,squared,29,0.081833,1
+"spike (0, ±2)",10,ML,29,0.064208,1
+none,4,squared,30,0.049291,1
+none,4,ML,30,0.039166,1
+none,6,ML,30,0.047709,1
+none,6,squared,30,0.057167,1
+none,8,squared,30,0.068375,1
+none,8,ML,30,0.05525,1
+none,10,ML,30,0.069459,1
+none,10,squared,30,0.081833,1
+CBD eta=1,4,squared,30,0.049584,0
+CBD eta=1,4,ML,30,0.040583,0
+CBD eta=1,6,squared,30,0.060625,1
+CBD eta=1,6,ML,30,0.048708,1
+CBD eta=1,8,squared,30,0.071584,1
+CBD eta=1,8,ML,30,0.053667,1
+CBD eta=1,10,ML,30,0.061666,1
+CBD eta=1,10,squared,30,0.07675,1
+CBD eta=2,4,squared,30,0.046708,1
+CBD eta=2,4,ML,30,0.045334,1
+CBD eta=2,6,squared,30,0.060833,1
+CBD eta=2,6,ML,30,0.048458,1
+CBD eta=2,8,ML,30,0.057625,1
+CBD eta=2,8,squared,30,0.070416,1
+CBD eta=2,10,squared,30,0.082416,1
+CBD eta=2,10,ML,30,0.064792,1
+CBD eta=4,4,ML,30,0.044166,0
+CBD eta=4,4,squared,30,0.048542,0
+CBD eta=4,6,squared,30,0.059959,0
+CBD eta=4,6,ML,30,0.050458,0
+CBD eta=4,8,ML,30,0.059334,1
+CBD eta=4,8,squared,30,0.070875,1
+CBD eta=4,10,ML,30,0.06675,1
+CBD eta=4,10,squared,30,0.082375,1
+Gaussian-like sigma=1,4,squared,30,0.049583,0
+Gaussian-like sigma=1,4,ML,30,0.043666,0
+Gaussian-like sigma=1,6,squared,30,0.060667,0
+Gaussian-like sigma=1,6,ML,30,0.050833,0
+Gaussian-like sigma=1,8,ML,30,0.05875,1
+Gaussian-like sigma=1,8,squared,30,0.070041,1
+Gaussian-like sigma=1,10,ML,30,0.066792,1
+Gaussian-like sigma=1,10,squared,30,0.081083,1
+"uniform [-2,2]",4,squared,30,0.04775,0
+"uniform [-2,2]",4,ML,30,0.03975,0
+"uniform [-2,2]",6,ML,30,0.05025,0
+"uniform [-2,2]",6,squared,30,0.058916,0
+"uniform [-2,2]",8,ML,30,0.057333,0
+"uniform [-2,2]",8,squared,30,0.070167,1
+"uniform [-2,2]",10,ML,30,0.070334,1
+"uniform [-2,2]",10,squared,30,0.080834,1
+"spike (0, ±2)",4,ML,30,0.041458,1
+"spike (0, ±2)",4,squared,30,0.048875,1
+"spike (0, ±2)",6,squared,30,0.060416,1
+"spike (0, ±2)",6,ML,30,0.050959,1
+"spike (0, ±2)",8,ML,30,0.057917,1
+"spike (0, ±2)",8,squared,30,0.070458,1
+"spike (0, ±2)",10,ML,30,0.065625,1
+"spike (0, ±2)",10,squared,30,0.079959,1
+none,4,squared,31,0.048459,1
+none,4,ML,31,0.039333,1
+none,6,squared,31,0.057916,1
+none,6,ML,31,0.047084,1
+none,8,squared,31,0.068958,1
+none,8,ML,31,0.05425,1
+none,10,squared,31,0.079583,1
+none,10,ML,31,0.062458,1
+CBD eta=1,4,ML,31,0.039875,1
+CBD eta=1,4,squared,31,0.046958,1
+CBD eta=1,6,ML,31,0.048042,1
+CBD eta=1,6,squared,31,0.0575,1
+CBD eta=1,8,squared,31,0.069209,1
+CBD eta=1,8,ML,31,0.05525,1
+CBD eta=1,10,ML,31,0.069875,1
+CBD eta=1,10,squared,31,0.080791,1
+CBD eta=2,4,squared,31,0.049833,0
+CBD eta=2,4,ML,31,0.04075,0
+CBD eta=2,6,ML,31,0.049834,1
+CBD eta=2,6,squared,31,0.058292,1
+CBD eta=2,8,squared,31,0.068167,1
+CBD eta=2,8,ML,31,0.054791,1
+CBD eta=2,10,ML,31,0.063166,1
+CBD eta=2,10,squared,31,0.078542,1
+CBD eta=4,4,squared,31,0.048375,0
+CBD eta=4,4,ML,31,0.042292,0
+CBD eta=4,6,ML,31,0.04925,0
+CBD eta=4,6,squared,31,0.057584,0
+CBD eta=4,8,ML,31,0.06325,0
+CBD eta=4,8,squared,31,0.069833,0
+CBD eta=4,10,squared,31,0.081458,0
+CBD eta=4,10,ML,31,0.066334,0
+Gaussian-like sigma=1,4,squared,31,0.049417,0
+Gaussian-like sigma=1,4,ML,31,0.043459,0
+Gaussian-like sigma=1,6,squared,31,0.060292,1
+Gaussian-like sigma=1,6,ML,31,0.050583,1
+Gaussian-like sigma=1,8,ML,31,0.058375,1
+Gaussian-like sigma=1,8,squared,31,0.070125,1
+Gaussian-like sigma=1,10,squared,31,0.079167,1
+Gaussian-like sigma=1,10,ML,31,0.06425,1
+"uniform [-2,2]",4,squared,31,0.04775,1
+"uniform [-2,2]",4,ML,31,0.039875,0
+"uniform [-2,2]",6,squared,31,0.058333,1
+"uniform [-2,2]",6,ML,31,0.046625,0
+"uniform [-2,2]",8,ML,31,0.062041,1
+"uniform [-2,2]",8,squared,31,0.069709,1
+"uniform [-2,2]",10,ML,31,0.065834,1
+"uniform [-2,2]",10,squared,31,0.081166,1
+"spike (0, ±2)",4,squared,31,0.049916,1
+"spike (0, ±2)",4,ML,31,0.0405,1
+"spike (0, ±2)",6,ML,31,0.049042,1
+"spike (0, ±2)",6,squared,31,0.059334,1
+"spike (0, ±2)",8,squared,31,0.070375,1
+"spike (0, ±2)",8,ML,31,0.056917,1
+"spike (0, ±2)",10,squared,31,0.081833,1
+"spike (0, ±2)",10,ML,31,0.065583,1
+none,4,ML,32,0.041625,1
+none,4,squared,32,0.049334,1
+none,6,ML,32,0.0495,1
+none,6,squared,32,0.060209,1
+none,8,squared,32,0.070708,1
+none,8,ML,32,0.05675,1
+none,10,ML,32,0.064917,1
+none,10,squared,32,0.080417,1
+CBD eta=1,4,ML,32,0.040167,0
+CBD eta=1,4,squared,32,0.047583,0
+CBD eta=1,6,ML,32,0.047458,1
+CBD eta=1,6,squared,32,0.057833,1
+CBD eta=1,8,ML,32,0.055458,1
+CBD eta=1,8,squared,32,0.067625,1
+CBD eta=1,10,ML,32,0.062666,1
+CBD eta=1,10,squared,32,0.078084,1
+CBD eta=2,4,ML,32,0.0405,0
+CBD eta=2,4,squared,32,0.04725,0
+CBD eta=2,6,ML,32,0.047292,0
+CBD eta=2,6,squared,32,0.057958,0
+CBD eta=2,8,squared,32,0.069291,0
+CBD eta=2,8,ML,32,0.054375,0
+CBD eta=2,10,ML,32,0.063125,1
+CBD eta=2,10,squared,32,0.078125,1
+CBD eta=4,4,squared,32,0.054041,0
+CBD eta=4,4,ML,32,0.043292,0
+CBD eta=4,6,ML,32,0.051625,0
+CBD eta=4,6,squared,32,0.059583,0
+CBD eta=4,8,ML,32,0.0585,1
+CBD eta=4,8,squared,32,0.070666,1
+CBD eta=4,10,squared,32,0.082084,1
+CBD eta=4,10,ML,32,0.080458,1
+Gaussian-like sigma=1,4,ML,32,0.153417,1
+Gaussian-like sigma=1,4,squared,32,0.068917,1
+Gaussian-like sigma=1,6,ML,32,0.061709,1
+Gaussian-like sigma=1,6,squared,32,0.064125,1
+Gaussian-like sigma=1,8,ML,32,0.06625,1
+Gaussian-like sigma=1,8,squared,32,0.073375,1
+Gaussian-like sigma=1,10,ML,32,0.069084,1
+Gaussian-like sigma=1,10,squared,32,0.08425,1
+"uniform [-2,2]",4,squared,32,0.052875,0
+"uniform [-2,2]",4,ML,32,0.042209,0
+"uniform [-2,2]",6,squared,32,0.062667,0
+"uniform [-2,2]",6,ML,32,0.049916,0
+"uniform [-2,2]",8,squared,32,0.0715,1
+"uniform [-2,2]",8,ML,32,0.057916,1
+"uniform [-2,2]",10,squared,32,0.100292,1
+"uniform [-2,2]",10,ML,32,0.064625,1
+"spike (0, ±2)",4,ML,32,0.043209,1
+"spike (0, ±2)",4,squared,32,0.050125,1
+"spike (0, ±2)",6,ML,32,0.050459,1
+"spike (0, ±2)",6,squared,32,0.060917,1
+"spike (0, ±2)",8,squared,32,0.071917,1
+"spike (0, ±2)",8,ML,32,0.057166,1
+"spike (0, ±2)",10,squared,32,0.083875,1
+"spike (0, ±2)",10,ML,32,0.064833,1
+none,4,ML,33,0.04325,1
+none,4,squared,33,0.049833,1
+none,6,ML,33,0.049959,1
+none,6,squared,33,0.06025,1
+none,8,squared,33,0.0715,1
+none,8,ML,33,0.058208,1
+none,10,squared,33,0.088417,1
+none,10,ML,33,0.073375,1
+CBD eta=1,4,squared,33,0.053541,1
+CBD eta=1,4,ML,33,0.041459,1
+CBD eta=1,6,ML,33,0.049791,1
+CBD eta=1,6,squared,33,0.060959,1
+CBD eta=1,8,squared,33,0.071625,1
+CBD eta=1,8,ML,33,0.056584,1
+CBD eta=1,10,ML,33,0.065125,1
+CBD eta=1,10,squared,33,0.081625,1
+CBD eta=2,4,squared,33,0.050125,1
+CBD eta=2,4,ML,33,0.040709,1
+CBD eta=2,6,ML,33,0.049875,1
+CBD eta=2,6,squared,33,0.059542,1
+CBD eta=2,8,ML,33,0.057625,1
+CBD eta=2,8,squared,33,0.083334,1
+CBD eta=2,10,ML,33,0.07,1
+CBD eta=2,10,squared,33,0.084125,1
+CBD eta=4,4,ML,33,0.046083,0
+CBD eta=4,4,squared,33,0.050041,0
+CBD eta=4,6,ML,33,0.054291,1
+CBD eta=4,6,squared,33,0.059708,1
+CBD eta=4,8,ML,33,0.058834,1
+CBD eta=4,8,squared,33,0.070333,1
+CBD eta=4,10,squared,33,0.082667,1
+CBD eta=4,10,ML,33,0.065708,1
+Gaussian-like sigma=1,4,ML,33,0.044125,0
+Gaussian-like sigma=1,4,squared,33,0.049167,0
+Gaussian-like sigma=1,6,squared,33,0.060791,1
+Gaussian-like sigma=1,6,ML,33,0.051042,1
+Gaussian-like sigma=1,8,squared,33,0.07125,1
+Gaussian-like sigma=1,8,ML,33,0.057792,1
+Gaussian-like sigma=1,10,squared,33,0.083417,1
+Gaussian-like sigma=1,10,ML,33,0.065541,1
+"uniform [-2,2]",4,ML,33,0.04225,1
+"uniform [-2,2]",4,squared,33,0.049416,0
+"uniform [-2,2]",6,ML,33,0.050375,1
+"uniform [-2,2]",6,squared,33,0.059625,0
+"uniform [-2,2]",8,squared,33,0.080209,1
+"uniform [-2,2]",8,ML,33,0.057042,1
+"uniform [-2,2]",10,squared,33,0.082791,0
+"uniform [-2,2]",10,ML,33,0.064917,1
+"spike (0, ±2)",4,squared,33,0.050791,0
+"spike (0, ±2)",4,ML,33,0.04125,1
+"spike (0, ±2)",6,squared,33,0.061,0
+"spike (0, ±2)",6,ML,33,0.048834,0
+"spike (0, ±2)",8,ML,33,0.061708,1
+"spike (0, ±2)",8,squared,33,0.070375,1
+"spike (0, ±2)",10,squared,33,0.082125,1
+"spike (0, ±2)",10,ML,33,0.064292,1
+none,4,squared,34,0.051667,1
+none,4,ML,34,0.04125,1
+none,6,ML,34,0.049958,1
+none,6,squared,34,0.06025,1
+none,8,squared,34,0.072208,1
+none,8,ML,34,0.056375,1
+none,10,ML,34,0.065417,1
+none,10,squared,34,0.082042,1
+CBD eta=1,4,squared,34,0.051959,0
+CBD eta=1,4,ML,34,0.040875,0
+CBD eta=1,6,squared,34,0.060417,1
+CBD eta=1,6,ML,34,0.048625,1
+CBD eta=1,8,squared,34,0.071667,1
+CBD eta=1,8,ML,34,0.057292,1
+CBD eta=1,10,ML,34,0.068042,1
+CBD eta=1,10,squared,34,0.082,1
+CBD eta=2,4,ML,34,0.043458,0
+CBD eta=2,4,squared,34,0.09175,0
+CBD eta=2,6,ML,34,0.093792,0
+CBD eta=2,6,squared,34,0.089125,0
+CBD eta=2,8,squared,34,0.09075,1
+CBD eta=2,8,ML,34,0.068416,1
+CBD eta=2,10,squared,34,0.104583,0
+CBD eta=2,10,ML,34,0.079333,1
+CBD eta=4,4,squared,34,0.053916,0
+CBD eta=4,4,ML,34,0.045042,0
+CBD eta=4,6,squared,34,0.078917,0
+CBD eta=4,6,ML,34,0.060333,0
+CBD eta=4,8,ML,34,0.093584,0
+CBD eta=4,8,squared,34,0.074167,0
+CBD eta=4,10,squared,34,0.083875,0
+CBD eta=4,10,ML,34,0.066167,0
+Gaussian-like sigma=1,4,ML,34,0.045583,1
+Gaussian-like sigma=1,4,squared,34,0.049291,1
+Gaussian-like sigma=1,6,ML,34,0.081167,1
+Gaussian-like sigma=1,6,squared,34,0.075167,1
+Gaussian-like sigma=1,8,ML,34,0.066458,1
+Gaussian-like sigma=1,8,squared,34,0.080042,1
+Gaussian-like sigma=1,10,ML,34,0.068459,1
+Gaussian-like sigma=1,10,squared,34,0.090042,1
+"uniform [-2,2]",4,squared,34,0.06675,0
+"uniform [-2,2]",4,ML,34,0.137583,0
+"uniform [-2,2]",6,ML,34,0.056333,0
+"uniform [-2,2]",6,squared,34,0.073292,0
+"uniform [-2,2]",8,ML,34,0.070833,1
+"uniform [-2,2]",8,squared,34,0.088542,0
+"uniform [-2,2]",10,ML,34,0.075875,1
+"uniform [-2,2]",10,squared,34,0.101084,0
+"spike (0, ±2)",4,squared,34,0.053,1
+"spike (0, ±2)",4,ML,34,0.041375,1
+"spike (0, ±2)",6,ML,34,0.058042,1
+"spike (0, ±2)",6,squared,34,0.072292,1
+"spike (0, ±2)",8,squared,34,0.087208,1
+"spike (0, ±2)",8,ML,34,0.066333,1
+"spike (0, ±2)",10,ML,34,0.068708,1
+"spike (0, ±2)",10,squared,34,0.097542,1
+none,4,squared,35,0.05175,1
+none,4,ML,35,0.040958,1
+none,6,ML,35,0.070666,1
+none,6,squared,35,0.076625,1
+none,8,ML,35,0.06575,1
+none,8,squared,35,0.083958,1
+none,10,ML,35,0.075625,1
+none,10,squared,35,0.099708,1
+CBD eta=1,4,ML,35,0.042625,0
+CBD eta=1,4,squared,35,0.049833,0
+CBD eta=1,6,ML,35,0.058667,1
+CBD eta=1,6,squared,35,0.078708,1
+CBD eta=1,8,squared,35,0.08475,1
+CBD eta=1,8,ML,35,0.065334,1
+CBD eta=1,10,ML,35,0.068125,1
+CBD eta=1,10,squared,35,0.096375,1
+CBD eta=2,4,ML,35,0.042709,0
+CBD eta=2,4,squared,35,0.048417,0
+CBD eta=2,6,squared,35,0.078583,0
+CBD eta=2,6,ML,35,0.057083,0
+CBD eta=2,8,ML,35,0.059583,0
+CBD eta=2,8,squared,35,0.082875,0
+CBD eta=2,10,ML,35,0.075125,1
+CBD eta=2,10,squared,35,0.097333,1
+CBD eta=4,4,ML,35,0.044833,1
+CBD eta=4,4,squared,35,0.049334,1
+CBD eta=4,6,squared,35,0.075625,1
+CBD eta=4,6,ML,35,0.058959,1
+CBD eta=4,8,ML,35,0.0695,1
+CBD eta=4,8,squared,35,0.088292,1
+CBD eta=4,10,ML,35,0.075416,1
+CBD eta=4,10,squared,35,0.095917,1
+Gaussian-like sigma=1,4,squared,35,0.050458,1
+Gaussian-like sigma=1,4,ML,35,0.042458,1
+Gaussian-like sigma=1,6,ML,35,0.0575,1
+Gaussian-like sigma=1,6,squared,35,0.084416,1
+Gaussian-like sigma=1,8,squared,35,0.083333,1
+Gaussian-like sigma=1,8,ML,35,0.066916,1
+Gaussian-like sigma=1,10,squared,35,0.099625,1
+Gaussian-like sigma=1,10,ML,35,0.074584,1
+"uniform [-2,2]",4,ML,35,0.04275,0
+"uniform [-2,2]",4,squared,35,0.049167,0
+"uniform [-2,2]",6,squared,35,0.074958,0
+"uniform [-2,2]",6,ML,35,0.057292,1
+"uniform [-2,2]",8,ML,35,0.067958,1
+"uniform [-2,2]",8,squared,35,0.084458,0
+"uniform [-2,2]",10,ML,35,0.085958,1
+"uniform [-2,2]",10,squared,35,0.095334,1
+"spike (0, ±2)",4,ML,35,0.041875,1
+"spike (0, ±2)",4,squared,35,0.0495,0
+"spike (0, ±2)",6,squared,35,0.073041,0
+"spike (0, ±2)",6,ML,35,0.0575,1
+"spike (0, ±2)",8,squared,35,0.083958,1
+"spike (0, ±2)",8,ML,35,0.065583,1
+"spike (0, ±2)",10,ML,35,0.076125,1
+"spike (0, ±2)",10,squared,35,0.098375,1
+none,4,squared,36,0.051166,1
+none,4,ML,36,0.041125,1
+none,6,ML,36,0.057584,1
+none,6,squared,36,0.072833,1
+none,8,ML,36,0.0655,1
+none,8,squared,36,0.087875,1
+none,10,squared,36,0.0975,1
+none,10,ML,36,0.072458,1
+CBD eta=1,4,ML,36,0.0415,1
+CBD eta=1,4,squared,36,0.049125,1
+CBD eta=1,6,ML,36,0.0595,1
+CBD eta=1,6,squared,36,0.074666,1
+CBD eta=1,8,squared,36,0.084834,1
+CBD eta=1,8,ML,36,0.065666,1
+CBD eta=1,10,ML,36,0.0955,1
+CBD eta=1,10,squared,36,0.188667,1
+CBD eta=2,4,squared,36,0.051166,0
+CBD eta=2,4,ML,36,0.041542,0
+CBD eta=2,6,ML,36,0.054792,1
+CBD eta=2,6,squared,36,0.072583,1
+CBD eta=2,8,ML,36,0.065792,1
+CBD eta=2,8,squared,36,0.085833,1
+CBD eta=2,10,squared,36,0.101958,1
+CBD eta=2,10,ML,36,0.073166,1
+CBD eta=4,4,ML,36,0.045584,0
+CBD eta=4,4,squared,36,0.049208,0
+CBD eta=4,6,ML,36,0.0545,0
+CBD eta=4,6,squared,36,0.072708,0
+CBD eta=4,8,squared,36,0.084417,0
+CBD eta=4,8,ML,36,0.066667,0
+CBD eta=4,10,squared,36,0.100083,0
+CBD eta=4,10,ML,36,0.075208,0
+Gaussian-like sigma=1,4,squared,36,0.050417,1
+Gaussian-like sigma=1,4,ML,36,0.044334,1
+Gaussian-like sigma=1,6,ML,36,0.061084,1
+Gaussian-like sigma=1,6,squared,36,0.073958,1
+Gaussian-like sigma=1,8,squared,36,0.084166,1
+Gaussian-like sigma=1,8,ML,36,0.066667,1
+Gaussian-like sigma=1,10,ML,36,0.078667,1
+Gaussian-like sigma=1,10,squared,36,0.099167,1
+"uniform [-2,2]",4,ML,36,0.042042,0
+"uniform [-2,2]",4,squared,36,0.047708,0
+"uniform [-2,2]",6,squared,36,0.078916,0
+"uniform [-2,2]",6,ML,36,0.057084,1
+"uniform [-2,2]",8,ML,36,0.069708,1
+"uniform [-2,2]",8,squared,36,0.087042,0
+"uniform [-2,2]",10,ML,36,0.074458,1
+"uniform [-2,2]",10,squared,36,0.095541,1
+"spike (0, ±2)",4,squared,36,0.050041,1
+"spike (0, ±2)",4,ML,36,0.041,1
+"spike (0, ±2)",6,squared,36,0.073084,1
+"spike (0, ±2)",6,ML,36,0.111334,1
+"spike (0, ±2)",8,squared,36,0.08225,1
+"spike (0, ±2)",8,ML,36,0.064041,1
+"spike (0, ±2)",10,ML,36,0.076375,1
+"spike (0, ±2)",10,squared,36,0.104541,1
+none,4,squared,37,0.049833,1
+none,4,ML,37,0.039417,1
+none,6,squared,37,0.069834,1
+none,6,ML,37,0.055125,1
+none,8,ML,37,0.072167,1
+none,8,squared,37,0.08675,1
+none,10,ML,37,0.075833,1
+none,10,squared,37,0.094167,1
+CBD eta=1,4,squared,37,0.050417,0
+CBD eta=1,4,ML,37,0.040584,0
+CBD eta=1,6,ML,37,0.057208,1
+CBD eta=1,6,squared,37,0.091666,1
+CBD eta=1,8,ML,37,0.064833,1
+CBD eta=1,8,squared,37,0.083542,1
+CBD eta=1,10,ML,37,0.075125,1
+CBD eta=1,10,squared,37,0.101042,1
+CBD eta=2,4,ML,37,0.042583,0
+CBD eta=2,4,squared,37,0.049083,0
+CBD eta=2,6,ML,37,0.057958,1
+CBD eta=2,6,squared,37,0.072792,1
+CBD eta=2,8,ML,37,0.065958,1
+CBD eta=2,8,squared,37,0.084708,1
+CBD eta=2,10,ML,37,0.104459,1
+CBD eta=2,10,squared,37,0.088625,1
+CBD eta=4,4,squared,37,0.056041,0
+CBD eta=4,4,ML,37,0.045667,0
+CBD eta=4,6,ML,37,0.053541,1
+CBD eta=4,6,squared,37,0.061292,1
+CBD eta=4,8,squared,37,0.071417,1
+CBD eta=4,8,ML,37,0.058291,1
+CBD eta=4,10,ML,37,0.068541,1
+CBD eta=4,10,squared,37,0.082291,1
+Gaussian-like sigma=1,4,squared,37,0.0505,0
+Gaussian-like sigma=1,4,ML,37,0.043625,0
+Gaussian-like sigma=1,6,ML,37,0.052,0
+Gaussian-like sigma=1,6,squared,37,0.060125,0
+Gaussian-like sigma=1,8,ML,37,0.059333,1
+Gaussian-like sigma=1,8,squared,37,0.070041,1
+Gaussian-like sigma=1,10,ML,37,0.066875,1
+Gaussian-like sigma=1,10,squared,37,0.081792,1
+"uniform [-2,2]",4,squared,37,0.054541,0
+"uniform [-2,2]",4,ML,37,0.039666,0
+"uniform [-2,2]",6,squared,37,0.057041,0
+"uniform [-2,2]",6,ML,37,0.046041,0
+"uniform [-2,2]",8,ML,37,0.059917,1
+"uniform [-2,2]",8,squared,37,0.068208,1
+"uniform [-2,2]",10,squared,37,0.087459,1
+"uniform [-2,2]",10,ML,37,0.065292,1
+"spike (0, ±2)",4,ML,37,0.041583,0
+"spike (0, ±2)",4,squared,37,0.048875,0
+"spike (0, ±2)",6,ML,37,0.049458,1
+"spike (0, ±2)",6,squared,37,0.059833,1
+"spike (0, ±2)",8,squared,37,0.070958,1
+"spike (0, ±2)",8,ML,37,0.057209,1
+"spike (0, ±2)",10,squared,37,0.081875,1
+"spike (0, ±2)",10,ML,37,0.0655,1
+none,4,squared,38,0.059542,1
+none,4,ML,38,0.041541,1
+none,6,ML,38,0.049875,1
+none,6,squared,38,0.059917,1
+none,8,ML,38,0.058459,1
+none,8,squared,38,0.071792,1
+none,10,ML,38,0.06575,1
+none,10,squared,38,0.086792,1
+CBD eta=1,4,ML,38,0.042208,0
+CBD eta=1,4,squared,38,0.049125,0
+CBD eta=1,6,squared,38,0.060375,1
+CBD eta=1,6,ML,38,0.048958,1
+CBD eta=1,8,ML,38,0.057042,1
+CBD eta=1,8,squared,38,0.071083,1
+CBD eta=1,10,squared,38,0.082375,1
+CBD eta=1,10,ML,38,0.065625,1
+CBD eta=2,4,ML,38,0.04225,0
+CBD eta=2,4,squared,38,0.049208,0
+CBD eta=2,6,ML,38,0.05,0
+CBD eta=2,6,squared,38,0.059958,0
+CBD eta=2,8,squared,38,0.071291,1
+CBD eta=2,8,ML,38,0.057458,1
+CBD eta=2,10,ML,38,0.063167,1
+CBD eta=2,10,squared,38,0.077417,1
+CBD eta=4,4,squared,38,0.047583,0
+CBD eta=4,4,ML,38,0.041209,0
+CBD eta=4,6,squared,38,0.064584,0
+CBD eta=4,6,ML,38,0.058875,0
+CBD eta=4,8,squared,38,0.071917,0
+CBD eta=4,8,ML,38,0.058125,0
+CBD eta=4,10,ML,38,0.067167,0
+CBD eta=4,10,squared,38,0.081042,0
+Gaussian-like sigma=1,4,ML,38,0.058166,0
+Gaussian-like sigma=1,4,squared,38,0.055292,0
+Gaussian-like sigma=1,6,ML,38,0.055875,1
+Gaussian-like sigma=1,6,squared,38,0.062542,1
+Gaussian-like sigma=1,8,ML,38,0.0605,1
+Gaussian-like sigma=1,8,squared,38,0.071666,1
+Gaussian-like sigma=1,10,ML,38,0.068625,1
+Gaussian-like sigma=1,10,squared,38,0.081333,1
+"uniform [-2,2]",4,ML,38,0.041167,0
+"uniform [-2,2]",4,squared,38,0.047667,0
+"uniform [-2,2]",6,squared,38,0.058459,1
+"uniform [-2,2]",6,ML,38,0.046916,0
+"uniform [-2,2]",8,ML,38,0.055292,1
+"uniform [-2,2]",8,squared,38,0.076208,1
+"uniform [-2,2]",10,squared,38,0.081666,1
+"uniform [-2,2]",10,ML,38,0.065125,1
+"spike (0, ±2)",4,ML,38,0.042333,1
+"spike (0, ±2)",4,squared,38,0.046959,1
+"spike (0, ±2)",6,ML,38,0.0465,1
+"spike (0, ±2)",6,squared,38,0.055708,1
+"spike (0, ±2)",8,ML,38,0.053667,1
+"spike (0, ±2)",8,squared,38,0.082334,1
+"spike (0, ±2)",10,squared,38,0.083333,1
+"spike (0, ±2)",10,ML,38,0.06475,1
+none,4,ML,39,0.04275,1
+none,4,squared,39,0.050291,1
+none,6,ML,39,0.05025,1
+none,6,squared,39,0.059417,1
+none,8,squared,39,0.068416,1
+none,8,ML,39,0.055375,1
+none,10,squared,39,0.082792,1
+none,10,ML,39,0.065333,1
+CBD eta=1,4,squared,39,0.049958,0
+CBD eta=1,4,ML,39,0.040833,0
+CBD eta=1,6,squared,39,0.060667,1
+CBD eta=1,6,ML,39,0.048625,1
+CBD eta=1,8,ML,39,0.057292,1
+CBD eta=1,8,squared,39,0.071458,1
+CBD eta=1,10,ML,39,0.064709,1
+CBD eta=1,10,squared,39,0.081875,1
+CBD eta=2,4,ML,39,0.041125,0
+CBD eta=2,4,squared,39,0.047292,0
+CBD eta=2,6,ML,39,0.053,1
+CBD eta=2,6,squared,39,0.060125,1
+CBD eta=2,8,ML,39,0.05725,1
+CBD eta=2,8,squared,39,0.071083,1
+CBD eta=2,10,squared,39,0.081583,1
+CBD eta=2,10,ML,39,0.062,1
+CBD eta=4,4,squared,39,0.048667,0
+CBD eta=4,4,ML,39,0.04325,0
+CBD eta=4,6,squared,39,0.06125,0
+CBD eta=4,6,ML,39,0.0505,0
+CBD eta=4,8,ML,39,0.058875,1
+CBD eta=4,8,squared,39,0.070708,1
+CBD eta=4,10,ML,39,0.0645,1
+CBD eta=4,10,squared,39,0.078291,1
+Gaussian-like sigma=1,4,ML,39,0.042792,1
+Gaussian-like sigma=1,4,squared,39,0.04725,1
+Gaussian-like sigma=1,6,ML,39,0.050041,1
+Gaussian-like sigma=1,6,squared,39,0.057042,1
+Gaussian-like sigma=1,8,ML,39,0.056791,1
+Gaussian-like sigma=1,8,squared,39,0.06725,1
+Gaussian-like sigma=1,10,squared,39,0.08475,1
+Gaussian-like sigma=1,10,ML,39,0.067,1
+"uniform [-2,2]",4,squared,39,0.050209,0
+"uniform [-2,2]",4,ML,39,0.0415,0
+"uniform [-2,2]",6,ML,39,0.050208,0
+"uniform [-2,2]",6,squared,39,0.059417,0
+"uniform [-2,2]",8,squared,39,0.071417,0
+"uniform [-2,2]",8,ML,39,0.05625,1
+"uniform [-2,2]",10,squared,39,0.083,1
+"uniform [-2,2]",10,ML,39,0.0695,1
+"spike (0, ±2)",4,ML,39,0.041875,0
+"spike (0, ±2)",4,squared,39,0.049,0
+"spike (0, ±2)",6,squared,39,0.060667,1
+"spike (0, ±2)",6,ML,39,0.048583,1
+"spike (0, ±2)",8,squared,39,0.071083,1
+"spike (0, ±2)",8,ML,39,0.056625,1
+"spike (0, ±2)",10,squared,39,0.086042,1
+"spike (0, ±2)",10,ML,39,0.064959,1
